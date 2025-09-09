@@ -1,0 +1,756 @@
+CustomerID,Name,Age,Gender,Email,SignupDate,SubscriptionType,Churned,FeedbackID,FeedbackText,Sentiment,TransactionID,Date,HoursWatched,DeviceType,MonthlySpend
+1,Courtney Wu,44,F,christopher92@example.net,2021-10-24,Standard,No,F0077,Good variety but app is slow.,Positive,T0313,2024-06-23,11.0,TV,199.0
+1,Courtney Wu,44,F,christopher92@example.net,2021-10-24,Standard,No,F0202,"Amazing shows, best streaming service!",Negative,T0313,2024-06-23,11.0,TV,199.0
+1,Courtney Wu,44,F,christopher92@example.net,2021-10-24,Standard,No,F0236,"Amazing shows, best streaming service!",Neutral,T0313,2024-06-23,11.0,TV,199.0
+2,Adrian Reed,49,M,janet61@example.com,2024-06-02,Standard,No,F0239,"Decent experience, but can improve.",Negative,,,,,
+3,Dustin Nelson,18,M,zaguirre@example.com,2022-09-12,Premium,Yes,,,,T0028,2023-09-20,23.0,Mobile,299.0
+3,Dustin Nelson,18,M,zaguirre@example.com,2022-09-12,Premium,Yes,,,,T0483,2025-03-27,15.0,Laptop,399.0
+4,Larry Bradford,65,F,whill@example.org,2023-07-12,Standard,No,F0088,Too expensive for what it offers.,Neutral,T0386,2025-05-07,16.0,Mobile,399.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0004,Too expensive for what it offers.,Negative,T0065,2024-03-18,36.0,Tablet,499.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0004,Too expensive for what it offers.,Negative,T0329,2023-10-03,1.0,Laptop,199.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0004,Too expensive for what it offers.,Negative,T0370,2024-02-23,14.0,Tablet,299.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0004,Too expensive for what it offers.,Negative,T0499,2025-08-20,36.0,Tablet,399.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0250,"Amazing shows, best streaming service!",Negative,T0065,2024-03-18,36.0,Tablet,499.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0250,"Amazing shows, best streaming service!",Negative,T0329,2023-10-03,1.0,Laptop,199.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0250,"Amazing shows, best streaming service!",Negative,T0370,2024-02-23,14.0,Tablet,299.0
+5,Jesus Acosta,41,F,dixonroger@example.org,2022-02-18,Standard,Yes,F0250,"Amazing shows, best streaming service!",Negative,T0499,2025-08-20,36.0,Tablet,399.0
+6,Patricia Montgomery,19,F,williamsaaron@example.com,2023-11-05,Standard,No,F0097,Too expensive for what it offers.,Neutral,T0153,2025-01-20,1.0,Laptop,499.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0061,Good variety but app is slow.,Neutral,T0019,2025-01-01,7.0,Mobile,399.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0061,Good variety but app is slow.,Neutral,T0100,2025-01-02,39.0,TV,299.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0061,Good variety but app is slow.,Neutral,T0318,2024-05-25,2.0,Laptop,399.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0105,Too expensive for what it offers.,Positive,T0019,2025-01-01,7.0,Mobile,399.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0105,Too expensive for what it offers.,Positive,T0100,2025-01-02,39.0,TV,299.0
+7,Scott Perez DVM,21,F,tayloreric@example.com,2025-06-28,Standard,No,F0105,Too expensive for what it offers.,Positive,T0318,2024-05-25,2.0,Laptop,399.0
+8,Kathryn Meyers,21,M,tammygarner@example.com,2023-09-08,Basic,Yes,F0029,"Hardly any new movies, I cancelled.",Negative,T0456,2024-05-10,33.0,Laptop,499.0
+9,Misty Trevino,54,F,kimberlybennett@example.org,2023-05-22,Premium,No,,,,T0029,2024-05-04,10.0,Mobile,399.0
+9,Misty Trevino,54,F,kimberlybennett@example.org,2023-05-22,Premium,No,,,,T0382,2023-11-21,27.0,Tablet,199.0
+9,Misty Trevino,54,F,kimberlybennett@example.org,2023-05-22,Premium,No,,,,T0426,2025-02-16,37.0,Tablet,199.0
+10,Lori Nelson,35,F,saraavila@example.com,2022-11-16,Basic,No,F0102,"Amazing shows, best streaming service!",Neutral,T0442,2025-04-08,30.0,Laptop,299.0
+11,Matthew Mercado,18,M,james52@example.com,2022-06-21,Basic,No,,,,T0462,2024-09-26,14.0,Tablet,499.0
+12,William Burns,40,M,stevenwatkins@example.com,2024-11-24,Premium,Yes,,,,,,,,
+13,Heidi Williams,62,F,chambersjustin@example.org,2025-02-04,Standard,No,,,,,,,,
+14,Wanda Hughes,29,M,ahaynes@example.net,2020-10-26,Basic,Yes,F0255,"Great content, I love it!",Positive,T0175,2023-12-07,0.0,Tablet,199.0
+14,Wanda Hughes,29,M,ahaynes@example.net,2020-10-26,Basic,Yes,F0255,"Great content, I love it!",Positive,T0366,2023-09-28,21.0,Mobile,399.0
+15,Cory Walker,25,M,david50@example.com,2025-09-01,Standard,Yes,,,,T0242,2023-12-03,35.0,TV,399.0
+16,Angela Ward,28,M,sharon35@example.net,2022-09-14,Standard,Yes,,,,T0204,2025-06-08,12.0,Tablet,299.0
+17,Kimberly Andrews,25,F,qedwards@example.org,2023-06-04,Basic,No,,,,,,,,
+18,Margaret Moore,40,F,christian10@example.com,2024-05-27,Premium,Yes,,,,T0146,2025-06-18,28.0,Tablet,499.0
+18,Margaret Moore,40,F,christian10@example.com,2024-05-27,Premium,Yes,,,,T0200,2023-09-26,1.0,Mobile,299.0
+19,Jermaine Franklin,58,M,ugriffin@example.com,2022-03-16,Premium,Yes,,,,T0131,2024-12-30,22.0,Laptop,299.0
+19,Jermaine Franklin,58,M,ugriffin@example.com,2022-03-16,Premium,Yes,,,,T0389,2024-11-19,27.0,Mobile,399.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0007,"Great content, I love it!",Positive,T0033,2025-02-09,5.0,Tablet,399.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0007,"Great content, I love it!",Positive,T0215,2025-07-23,11.0,TV,399.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0007,"Great content, I love it!",Positive,T0459,2025-01-08,6.0,TV,499.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0113,Too expensive for what it offers.,Positive,T0033,2025-02-09,5.0,Tablet,399.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0113,Too expensive for what it offers.,Positive,T0215,2025-07-23,11.0,TV,399.0
+20,Erica Perry,59,M,washingtonjocelyn@example.net,2021-01-27,Premium,Yes,F0113,Too expensive for what it offers.,Positive,T0459,2025-01-08,6.0,TV,499.0
+21,Jennifer Espinoza,49,M,diane18@example.com,2023-12-05,Premium,No,,,,T0219,2025-01-19,34.0,Laptop,499.0
+21,Jennifer Espinoza,49,M,diane18@example.com,2023-12-05,Premium,No,,,,T0221,2025-04-15,26.0,TV,199.0
+22,Zachary Clark,28,M,geraldmartin@example.org,2023-12-20,Standard,Yes,F0297,Too expensive for what it offers.,Neutral,T0069,2024-01-06,32.0,Laptop,399.0
+23,Mr. Steven Soto Jr.,26,M,stephanie95@example.net,2023-05-08,Standard,Yes,,,,T0005,2025-05-19,8.0,TV,499.0
+23,Mr. Steven Soto Jr.,26,M,stephanie95@example.net,2023-05-08,Standard,Yes,,,,T0266,2024-01-03,5.0,Tablet,199.0
+23,Mr. Steven Soto Jr.,26,M,stephanie95@example.net,2023-05-08,Standard,Yes,,,,T0339,2023-09-27,39.0,TV,199.0
+23,Mr. Steven Soto Jr.,26,M,stephanie95@example.net,2023-05-08,Standard,Yes,,,,T0444,2025-01-29,16.0,Tablet,399.0
+23,Mr. Steven Soto Jr.,26,M,stephanie95@example.net,2023-05-08,Standard,Yes,,,,T0500,2025-06-19,29.0,Tablet,199.0
+24,Amy Bauer,53,M,fyates@example.org,2025-04-07,Premium,Yes,,,,T0128,2023-12-01,26.0,Tablet,399.0
+24,Amy Bauer,53,M,fyates@example.org,2025-04-07,Premium,Yes,,,,T0143,2023-10-06,18.0,Laptop,299.0
+25,John Price,44,F,nortonrobert@example.org,2024-02-16,Premium,Yes,F0206,"Great content, I love it!",Positive,T0087,2025-02-18,23.0,Mobile,399.0
+25,John Price,44,F,nortonrobert@example.org,2024-02-16,Premium,Yes,F0206,"Great content, I love it!",Positive,T0433,2023-09-14,36.0,Tablet,399.0
+25,John Price,44,F,nortonrobert@example.org,2024-02-16,Premium,Yes,F0206,"Great content, I love it!",Positive,T0494,2024-10-21,16.0,Laptop,399.0
+26,Omar Kelly,44,M,mark17@example.net,2025-02-01,Standard,No,F0192,"Great content, I love it!",Neutral,T0052,2024-07-26,21.0,Mobile,499.0
+26,Omar Kelly,44,M,mark17@example.net,2025-02-01,Standard,No,F0192,"Great content, I love it!",Neutral,T0407,2025-03-19,36.0,Mobile,299.0
+27,Joshua Perkins,42,F,tross@example.net,2023-12-22,Standard,Yes,,,,,,,,
+28,Timothy Martinez,23,M,ukelley@example.net,2023-04-03,Premium,Yes,,,,T0124,2024-11-07,15.0,Mobile,499.0
+28,Timothy Martinez,23,M,ukelley@example.net,2023-04-03,Premium,Yes,,,,T0244,2023-11-13,4.0,Mobile,499.0
+28,Timothy Martinez,23,M,ukelley@example.net,2023-04-03,Premium,Yes,,,,T0372,2024-11-15,1.0,TV,299.0
+29,Beverly Romero,60,M,staceymclean@example.com,2021-01-24,Basic,No,,,,T0251,2025-07-21,12.0,TV,299.0
+29,Beverly Romero,60,M,staceymclean@example.com,2021-01-24,Basic,No,,,,T0298,2024-09-01,35.0,Mobile,499.0
+29,Beverly Romero,60,M,staceymclean@example.com,2021-01-24,Basic,No,,,,T0299,2024-05-23,0.0,Mobile,199.0
+29,Beverly Romero,60,M,staceymclean@example.com,2021-01-24,Basic,No,,,,T0481,2023-10-30,16.0,Tablet,199.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0120,"Decent experience, but can improve.",Neutral,T0129,2024-10-25,6.0,Mobile,499.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0120,"Decent experience, but can improve.",Neutral,T0136,2025-05-09,37.0,Laptop,299.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0120,"Decent experience, but can improve.",Neutral,T0171,2023-12-03,25.0,Tablet,299.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0120,"Decent experience, but can improve.",Neutral,T0381,2023-12-18,29.0,Laptop,499.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0182,Too expensive for what it offers.,Positive,T0129,2024-10-25,6.0,Mobile,499.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0182,Too expensive for what it offers.,Positive,T0136,2025-05-09,37.0,Laptop,299.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0182,Too expensive for what it offers.,Positive,T0171,2023-12-03,25.0,Tablet,299.0
+30,Terry Sanchez,48,M,warrendonald@example.org,2021-03-14,Basic,Yes,F0182,Too expensive for what it offers.,Positive,T0381,2023-12-18,29.0,Laptop,499.0
+31,Mary Thompson,57,M,misty34@example.org,2025-07-28,Basic,No,F0247,Too expensive for what it offers.,Negative,T0234,2025-02-08,12.0,Mobile,299.0
+31,Mary Thompson,57,M,misty34@example.org,2025-07-28,Basic,No,F0247,Too expensive for what it offers.,Negative,T0446,2025-04-14,16.0,Mobile,199.0
+32,Christopher Caldwell,24,F,brandysexton@example.com,2024-01-26,Basic,No,F0170,"Hardly any new movies, I cancelled.",Negative,T0232,2025-08-29,23.0,TV,399.0
+32,Christopher Caldwell,24,F,brandysexton@example.com,2024-01-26,Basic,No,F0170,"Hardly any new movies, I cancelled.",Negative,T0238,2024-01-13,26.0,TV,399.0
+32,Christopher Caldwell,24,F,brandysexton@example.com,2024-01-26,Basic,No,F0170,"Hardly any new movies, I cancelled.",Negative,T0445,2024-08-06,11.0,TV,499.0
+33,Corey Stewart,56,M,tranlisa@example.com,2022-11-01,Basic,No,,,,T0498,2024-10-19,39.0,Laptop,199.0
+34,Benjamin Rivera,56,F,fisherlogan@example.org,2022-10-31,Premium,Yes,F0053,Too expensive for what it offers.,Negative,T0130,2024-11-09,37.0,Laptop,499.0
+34,Benjamin Rivera,56,F,fisherlogan@example.org,2022-10-31,Premium,Yes,F0053,Too expensive for what it offers.,Negative,T0181,2024-03-14,1.0,Tablet,299.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0069,Too expensive for what it offers.,Positive,T0014,2024-10-08,34.0,Tablet,399.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0069,Too expensive for what it offers.,Positive,T0037,2024-09-10,5.0,Laptop,399.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0069,Too expensive for what it offers.,Positive,T0487,2025-03-10,16.0,TV,199.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0188,Good variety but app is slow.,Positive,T0014,2024-10-08,34.0,Tablet,399.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0188,Good variety but app is slow.,Positive,T0037,2024-09-10,5.0,Laptop,399.0
+35,Tyler Reeves,52,F,ajuarez@example.com,2022-09-19,Standard,No,F0188,Good variety but app is slow.,Positive,T0487,2025-03-10,16.0,TV,199.0
+36,Ms. Lori Meadows,50,M,patrick26@example.net,2021-05-23,Basic,No,,,,T0305,2024-05-30,16.0,Tablet,199.0
+36,Ms. Lori Meadows,50,M,patrick26@example.net,2021-05-23,Basic,No,,,,T0415,2025-04-27,0.0,Laptop,199.0
+37,Jennifer Martinez,52,M,hcastro@example.net,2020-12-28,Basic,No,F0133,"Decent experience, but can improve.",Positive,T0377,2023-11-10,27.0,Laptop,299.0
+37,Jennifer Martinez,52,M,hcastro@example.net,2020-12-28,Basic,No,F0214,"Decent experience, but can improve.",Positive,T0377,2023-11-10,27.0,Laptop,299.0
+38,Phillip Rivera,29,F,hharris@example.net,2025-05-23,Premium,No,F0174,"Amazing shows, best streaming service!",Negative,T0002,2025-05-17,4.0,Tablet,499.0
+38,Phillip Rivera,29,F,hharris@example.net,2025-05-23,Premium,No,F0174,"Amazing shows, best streaming service!",Negative,T0122,2024-12-16,25.0,Mobile,399.0
+38,Phillip Rivera,29,F,hharris@example.net,2025-05-23,Premium,No,F0174,"Amazing shows, best streaming service!",Negative,T0173,2023-10-31,37.0,Tablet,199.0
+38,Phillip Rivera,29,F,hharris@example.net,2025-05-23,Premium,No,F0174,"Amazing shows, best streaming service!",Negative,T0205,2024-12-31,39.0,Mobile,299.0
+38,Phillip Rivera,29,F,hharris@example.net,2025-05-23,Premium,No,F0174,"Amazing shows, best streaming service!",Negative,T0452,2023-09-17,29.0,TV,399.0
+39,Jeff Cain,41,M,lramirez@example.net,2022-09-27,Premium,No,F0167,"Great content, I love it!",Positive,T0448,2024-01-18,33.0,Mobile,499.0
+39,Jeff Cain,41,M,lramirez@example.net,2022-09-27,Premium,No,F0167,"Great content, I love it!",Positive,T0497,2024-03-13,38.0,Laptop,499.0
+40,William Sanders,49,M,nellis@example.net,2023-09-15,Basic,Yes,,,,T0261,2025-09-07,7.0,Mobile,499.0
+40,William Sanders,49,M,nellis@example.net,2023-09-15,Basic,Yes,,,,T0485,2025-01-11,22.0,Mobile,499.0
+41,David Wilson,48,M,anthonyvasquez@example.org,2023-07-05,Basic,Yes,F0224,"Amazing shows, best streaming service!",Neutral,,,,,
+42,Samantha Li,57,M,margaretlynch@example.org,2022-03-09,Basic,Yes,F0115,"Great content, I love it!",Neutral,T0420,2025-02-25,32.0,TV,199.0
+43,Lauren Williams,37,F,westcody@example.net,2021-01-02,Basic,No,,,,T0035,2025-08-14,2.0,Laptop,399.0
+44,Ralph Hicks,62,M,ygarcia@example.org,2022-02-13,Premium,Yes,F0059,"Great content, I love it!",Neutral,T0300,2025-07-15,5.0,Laptop,399.0
+44,Ralph Hicks,62,M,ygarcia@example.org,2022-02-13,Premium,Yes,F0211,"Decent experience, but can improve.",Negative,T0300,2025-07-15,5.0,Laptop,399.0
+45,William Rogers,64,F,brianobrien@example.net,2024-10-18,Basic,No,,,,T0021,2024-06-07,34.0,Mobile,499.0
+46,Desiree Gonzalez,62,F,molly30@example.net,2023-02-10,Basic,Yes,F0107,"Decent experience, but can improve.",Positive,T0360,2025-07-06,4.0,Laptop,499.0
+46,Desiree Gonzalez,62,F,molly30@example.net,2023-02-10,Basic,Yes,F0149,Too expensive for what it offers.,Negative,T0360,2025-07-06,4.0,Laptop,499.0
+47,Albert Harper,41,M,gordonnathaniel@example.net,2021-01-03,Standard,Yes,F0175,"Decent experience, but can improve.",Neutral,,,,,
+48,William Rocha,34,F,robert65@example.net,2023-02-07,Premium,Yes,F0021,"Amazing shows, best streaming service!",Neutral,T0079,2024-04-17,7.0,Tablet,199.0
+48,William Rocha,34,F,robert65@example.net,2023-02-07,Premium,Yes,F0185,"Decent experience, but can improve.",Negative,T0079,2024-04-17,7.0,Tablet,199.0
+48,William Rocha,34,F,robert65@example.net,2023-02-07,Premium,Yes,F0277,Too expensive for what it offers.,Neutral,T0079,2024-04-17,7.0,Tablet,199.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0166,"Hardly any new movies, I cancelled.",Negative,T0103,2024-08-12,3.0,Mobile,399.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0166,"Hardly any new movies, I cancelled.",Negative,T0325,2023-10-19,37.0,TV,199.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0166,"Hardly any new movies, I cancelled.",Negative,T0447,2024-07-25,23.0,Mobile,499.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0223,"Great content, I love it!",Neutral,T0103,2024-08-12,3.0,Mobile,399.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0223,"Great content, I love it!",Neutral,T0325,2023-10-19,37.0,TV,199.0
+49,Cindy Mitchell,60,M,robinsonstacey@example.net,2025-04-21,Basic,No,F0223,"Great content, I love it!",Neutral,T0447,2024-07-25,23.0,Mobile,499.0
+50,Jeffrey Hayden,35,F,william35@example.net,2024-08-11,Basic,No,F0039,"Hardly any new movies, I cancelled.",Positive,T0340,2024-07-09,15.0,Laptop,499.0
+51,Danny Moran,51,M,joshuarodgers@example.net,2023-11-11,Standard,No,,,,T0108,2025-05-19,2.0,Tablet,199.0
+51,Danny Moran,51,M,joshuarodgers@example.net,2023-11-11,Standard,No,,,,T0254,2023-09-23,27.0,TV,399.0
+51,Danny Moran,51,M,joshuarodgers@example.net,2023-11-11,Standard,No,,,,T0351,2023-11-10,7.0,TV,399.0
+52,Michelle Brown,36,F,timothyspencer@example.net,2024-12-16,Basic,No,F0215,"Amazing shows, best streaming service!",Negative,T0374,2025-02-28,17.0,Laptop,299.0
+52,Michelle Brown,36,F,timothyspencer@example.net,2024-12-16,Basic,No,F0215,"Amazing shows, best streaming service!",Negative,T0385,2025-04-09,29.0,Mobile,499.0
+53,Amanda Warren,53,F,kathleen98@example.net,2022-03-23,Premium,Yes,F0154,"Great content, I love it!",Negative,T0180,2025-06-11,36.0,Tablet,399.0
+54,Joshua Mccoy,20,M,tbartlett@example.org,2021-05-20,Standard,Yes,F0232,"Great content, I love it!",Negative,T0024,2025-05-12,30.0,TV,399.0
+54,Joshua Mccoy,20,M,tbartlett@example.org,2021-05-20,Standard,Yes,F0232,"Great content, I love it!",Negative,T0076,2023-09-29,21.0,Laptop,499.0
+54,Joshua Mccoy,20,M,tbartlett@example.org,2021-05-20,Standard,Yes,F0232,"Great content, I love it!",Negative,T0390,2024-06-14,29.0,Tablet,499.0
+55,Susan Gregory,40,F,scottchristina@example.com,2024-05-16,Premium,No,,,,T0174,2023-09-18,21.0,Laptop,499.0
+56,Roger Guerra,39,F,henrymarshall@example.org,2023-06-26,Standard,No,F0005,"Great content, I love it!",Negative,T0010,2025-02-24,2.0,TV,399.0
+56,Roger Guerra,39,F,henrymarshall@example.org,2023-06-26,Standard,No,F0005,"Great content, I love it!",Negative,T0183,2025-04-10,38.0,Tablet,499.0
+56,Roger Guerra,39,F,henrymarshall@example.org,2023-06-26,Standard,No,F0005,"Great content, I love it!",Negative,T0346,2024-12-16,10.0,TV,199.0
+56,Roger Guerra,39,F,henrymarshall@example.org,2023-06-26,Standard,No,F0005,"Great content, I love it!",Negative,T0482,2023-10-15,13.0,Mobile,499.0
+57,Lisa Contreras,53,M,marissajenkins@example.org,2021-06-26,Premium,Yes,,,,T0425,2024-11-22,17.0,Laptop,399.0
+57,Lisa Contreras,53,M,marissajenkins@example.org,2021-06-26,Premium,Yes,,,,T0486,2024-06-27,40.0,TV,399.0
+58,Autumn Avila,19,F,raven58@example.org,2021-04-02,Premium,No,F0087,Good variety but app is slow.,Negative,,,,,
+58,Autumn Avila,19,F,raven58@example.org,2021-04-02,Premium,No,F0104,"Decent experience, but can improve.",Positive,,,,,
+59,Amanda Bates,60,F,carl90@example.org,2024-12-23,Standard,Yes,F0111,"Hardly any new movies, I cancelled.",Neutral,T0353,2025-01-04,31.0,Laptop,499.0
+59,Amanda Bates,60,F,carl90@example.org,2024-12-23,Standard,Yes,F0140,"Hardly any new movies, I cancelled.",Negative,T0353,2025-01-04,31.0,Laptop,499.0
+60,Angela Yang,39,F,michael61@example.net,2022-11-29,Standard,Yes,,,,T0488,2024-09-14,33.0,TV,199.0
+61,Brian Baker,48,F,turnerjessica@example.net,2020-09-30,Standard,Yes,F0032,"Amazing shows, best streaming service!",Neutral,T0102,2024-12-11,24.0,Laptop,299.0
+61,Brian Baker,48,F,turnerjessica@example.net,2020-09-30,Standard,Yes,F0032,"Amazing shows, best streaming service!",Neutral,T0121,2025-08-27,1.0,TV,199.0
+61,Brian Baker,48,F,turnerjessica@example.net,2020-09-30,Standard,Yes,F0032,"Amazing shows, best streaming service!",Neutral,T0375,2024-11-23,9.0,TV,499.0
+61,Brian Baker,48,F,turnerjessica@example.net,2020-09-30,Standard,Yes,F0032,"Amazing shows, best streaming service!",Neutral,T0429,2025-04-16,11.0,Tablet,199.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0048,"Great content, I love it!",Negative,T0070,2025-08-20,28.0,Tablet,299.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0048,"Great content, I love it!",Negative,T0395,2025-02-25,20.0,Mobile,399.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0222,Too expensive for what it offers.,Neutral,T0070,2025-08-20,28.0,Tablet,299.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0222,Too expensive for what it offers.,Neutral,T0395,2025-02-25,20.0,Mobile,399.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0234,"Decent experience, but can improve.",Negative,T0070,2025-08-20,28.0,Tablet,299.0
+62,Angela Adams,47,F,zoneill@example.org,2021-09-03,Basic,Yes,F0234,"Decent experience, but can improve.",Negative,T0395,2025-02-25,20.0,Mobile,399.0
+63,Mrs. Tiffany Hanson,62,F,adkinscarolyn@example.net,2020-12-27,Standard,No,,,,T0283,2024-01-05,14.0,Laptop,199.0
+64,Stephen Walker,23,F,mcdowellronald@example.org,2025-01-17,Standard,No,,,,T0150,2024-01-14,33.0,Mobile,499.0
+64,Stephen Walker,23,F,mcdowellronald@example.org,2025-01-17,Standard,No,,,,T0155,2024-02-14,34.0,TV,199.0
+64,Stephen Walker,23,F,mcdowellronald@example.org,2025-01-17,Standard,No,,,,T0451,2024-11-30,36.0,Tablet,399.0
+65,Angela Flores,43,F,monica53@example.org,2021-06-23,Standard,Yes,F0263,"Amazing shows, best streaming service!",Positive,T0274,2024-12-08,35.0,TV,199.0
+65,Angela Flores,43,F,monica53@example.org,2021-06-23,Standard,Yes,F0265,"Amazing shows, best streaming service!",Positive,T0274,2024-12-08,35.0,TV,199.0
+66,Stacey Cruz,59,F,nicholashorton@example.com,2022-11-08,Premium,No,F0042,Too expensive for what it offers.,Neutral,,,,,
+66,Stacey Cruz,59,F,nicholashorton@example.com,2022-11-08,Premium,No,F0094,"Decent experience, but can improve.",Positive,,,,,
+67,Lynn Williams,61,M,swilkerson@example.net,2023-11-01,Premium,Yes,,,,T0167,2025-05-27,14.0,Laptop,399.0
+68,Anna Johnson,56,F,pmurphy@example.org,2025-06-28,Premium,No,F0018,Too expensive for what it offers.,Negative,T0081,2023-10-16,3.0,Mobile,199.0
+69,Leslie Sandoval,23,M,kristinyoung@example.org,2024-09-10,Standard,No,,,,T0082,2023-10-16,24.0,Tablet,499.0
+70,Javier Hopkins,28,F,christophermcclure@example.net,2022-02-24,Standard,Yes,,,,,,,,
+71,Calvin Clark,54,M,reeveserin@example.net,2021-01-04,Standard,Yes,F0252,Too expensive for what it offers.,Neutral,T0135,2025-08-18,32.0,Tablet,399.0
+71,Calvin Clark,54,M,reeveserin@example.net,2021-01-04,Standard,Yes,F0252,Too expensive for what it offers.,Neutral,T0260,2025-03-06,29.0,Mobile,199.0
+71,Calvin Clark,54,M,reeveserin@example.net,2021-01-04,Standard,Yes,F0252,Too expensive for what it offers.,Neutral,T0428,2024-08-19,21.0,Laptop,299.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0043,"Hardly any new movies, I cancelled.",Negative,T0126,2024-02-10,27.0,Tablet,199.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0043,"Hardly any new movies, I cancelled.",Negative,T0157,2024-11-22,23.0,Laptop,499.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0043,"Hardly any new movies, I cancelled.",Negative,T0247,2024-01-11,13.0,Tablet,499.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0043,"Hardly any new movies, I cancelled.",Negative,T0379,2024-05-15,27.0,Tablet,299.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0092,"Amazing shows, best streaming service!",Negative,T0126,2024-02-10,27.0,Tablet,199.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0092,"Amazing shows, best streaming service!",Negative,T0157,2024-11-22,23.0,Laptop,499.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0092,"Amazing shows, best streaming service!",Negative,T0247,2024-01-11,13.0,Tablet,499.0
+72,Timothy Wiggins,24,M,ashley39@example.org,2025-03-22,Basic,Yes,F0092,"Amazing shows, best streaming service!",Negative,T0379,2024-05-15,27.0,Tablet,299.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0225,Good variety but app is slow.,Neutral,T0319,2025-03-08,39.0,TV,199.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0225,Good variety but app is slow.,Neutral,T0356,2023-12-23,31.0,Laptop,399.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0233,Too expensive for what it offers.,Positive,T0319,2025-03-08,39.0,TV,199.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0233,Too expensive for what it offers.,Positive,T0356,2023-12-23,31.0,Laptop,399.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0268,"Great content, I love it!",Neutral,T0319,2025-03-08,39.0,TV,199.0
+73,Robert Allen,30,F,stevendaniel@example.org,2021-04-07,Standard,No,F0268,"Great content, I love it!",Neutral,T0356,2023-12-23,31.0,Laptop,399.0
+74,Charles Bolton,26,M,chorton@example.org,2022-09-16,Basic,Yes,,,,T0073,2025-06-13,1.0,TV,199.0
+74,Charles Bolton,26,M,chorton@example.org,2022-09-16,Basic,Yes,,,,T0224,2025-01-14,15.0,TV,299.0
+75,Diane Campbell,59,F,tony89@example.net,2022-08-01,Premium,Yes,F0073,"Decent experience, but can improve.",Negative,T0296,2025-04-28,29.0,Tablet,299.0
+75,Diane Campbell,59,F,tony89@example.net,2022-08-01,Premium,Yes,F0184,"Decent experience, but can improve.",Positive,T0296,2025-04-28,29.0,Tablet,299.0
+76,David Poole,26,M,kristin29@example.org,2024-07-10,Premium,No,,,,T0049,2025-07-04,39.0,Mobile,199.0
+76,David Poole,26,M,kristin29@example.org,2024-07-10,Premium,No,,,,T0056,2025-04-19,31.0,Mobile,499.0
+76,David Poole,26,M,kristin29@example.org,2024-07-10,Premium,No,,,,T0427,2024-09-24,18.0,Laptop,199.0
+77,Jessica Gonzalez,57,F,joycemark@example.com,2022-10-25,Basic,No,F0228,Too expensive for what it offers.,Positive,T0111,2025-04-11,27.0,Laptop,399.0
+77,Jessica Gonzalez,57,F,joycemark@example.com,2022-10-25,Basic,No,F0228,Too expensive for what it offers.,Positive,T0418,2025-02-03,10.0,Tablet,399.0
+78,Jennifer Pruitt,32,M,crystalmiller@example.com,2024-04-15,Premium,No,,,,,,,,
+79,John Clark,37,M,amy97@example.com,2022-06-05,Premium,Yes,,,,T0067,2024-11-29,26.0,Laptop,299.0
+80,Fred Wilcox,48,M,suarezdavid@example.org,2024-02-08,Basic,Yes,F0220,"Great content, I love it!",Positive,T0306,2024-04-24,6.0,TV,399.0
+80,Fred Wilcox,48,M,suarezdavid@example.org,2024-02-08,Basic,Yes,F0235,"Hardly any new movies, I cancelled.",Neutral,T0306,2024-04-24,6.0,TV,399.0
+81,Timothy Holt,56,M,billyschaefer@example.com,2023-10-06,Basic,No,,,,T0057,2024-07-27,29.0,TV,199.0
+81,Timothy Holt,56,M,billyschaefer@example.com,2023-10-06,Basic,No,,,,T0099,2024-11-13,35.0,TV,499.0
+81,Timothy Holt,56,M,billyschaefer@example.com,2023-10-06,Basic,No,,,,T0322,2025-05-07,22.0,Tablet,499.0
+82,Rachel Potter,56,M,strongjoyce@example.org,2021-11-16,Basic,Yes,F0130,"Great content, I love it!",Neutral,T0040,2024-05-04,20.0,Laptop,299.0
+82,Rachel Potter,56,M,strongjoyce@example.org,2021-11-16,Basic,Yes,F0130,"Great content, I love it!",Neutral,T0113,2024-06-13,15.0,Laptop,499.0
+82,Rachel Potter,56,M,strongjoyce@example.org,2021-11-16,Basic,Yes,F0130,"Great content, I love it!",Neutral,T0207,2024-05-18,36.0,Mobile,199.0
+83,Mrs. Kerri Morgan,18,F,nancy27@example.org,2024-03-09,Standard,Yes,F0257,"Amazing shows, best streaming service!",Negative,T0268,2024-03-02,20.0,Tablet,199.0
+83,Mrs. Kerri Morgan,18,F,nancy27@example.org,2024-03-09,Standard,Yes,F0273,"Amazing shows, best streaming service!",Positive,T0268,2024-03-02,20.0,Tablet,199.0
+83,Mrs. Kerri Morgan,18,F,nancy27@example.org,2024-03-09,Standard,Yes,F0299,"Amazing shows, best streaming service!",Neutral,T0268,2024-03-02,20.0,Tablet,199.0
+84,Alexandra Haney,60,M,xwallace@example.org,2022-02-06,Standard,No,F0013,"Hardly any new movies, I cancelled.",Positive,T0393,2025-08-05,11.0,Mobile,499.0
+85,Dwayne Reeves,57,M,khunt@example.net,2023-10-21,Premium,Yes,F0054,"Amazing shows, best streaming service!",Neutral,T0018,2025-08-02,8.0,Mobile,199.0
+85,Dwayne Reeves,57,M,khunt@example.net,2023-10-21,Premium,Yes,F0054,"Amazing shows, best streaming service!",Neutral,T0182,2024-01-27,14.0,Tablet,399.0
+85,Dwayne Reeves,57,M,khunt@example.net,2023-10-21,Premium,Yes,F0054,"Amazing shows, best streaming service!",Neutral,T0240,2024-07-29,8.0,TV,499.0
+85,Dwayne Reeves,57,M,khunt@example.net,2023-10-21,Premium,Yes,F0054,"Amazing shows, best streaming service!",Neutral,T0331,2024-08-21,32.0,Tablet,499.0
+86,Molly Thomas,62,M,qrivers@example.com,2025-08-15,Basic,Yes,F0064,"Decent experience, but can improve.",Neutral,T0084,2024-05-02,4.0,TV,199.0
+86,Molly Thomas,62,M,qrivers@example.com,2025-08-15,Basic,Yes,F0064,"Decent experience, but can improve.",Neutral,T0367,2023-12-19,16.0,Mobile,499.0
+87,Justin Lynch,46,F,xweber@example.com,2025-05-30,Basic,Yes,,,,T0179,2025-01-05,18.0,Mobile,299.0
+87,Justin Lynch,46,F,xweber@example.com,2025-05-30,Basic,Yes,,,,T0443,2024-10-06,31.0,TV,299.0
+88,Teresa Brown,41,M,copelandtimothy@example.com,2021-03-25,Basic,Yes,F0101,"Hardly any new movies, I cancelled.",Negative,,,,,
+89,Jose Hahn,58,M,hollycalderon@example.net,2023-12-14,Standard,No,,,,T0236,2024-10-09,0.0,Laptop,199.0
+89,Jose Hahn,58,M,hollycalderon@example.net,2023-12-14,Standard,No,,,,T0438,2024-12-26,10.0,Mobile,499.0
+90,Matthew Leblanc,59,M,barbara34@example.net,2024-08-25,Basic,No,F0128,"Hardly any new movies, I cancelled.",Neutral,T0001,2024-01-23,2.0,Laptop,499.0
+90,Matthew Leblanc,59,M,barbara34@example.net,2024-08-25,Basic,No,F0128,"Hardly any new movies, I cancelled.",Neutral,T0078,2025-09-07,40.0,Laptop,199.0
+91,Danny Blackburn,52,F,wheelersarah@example.com,2025-07-15,Standard,Yes,,,,T0294,2025-06-11,36.0,Laptop,399.0
+91,Danny Blackburn,52,F,wheelersarah@example.com,2025-07-15,Standard,Yes,,,,T0324,2025-03-05,4.0,TV,499.0
+91,Danny Blackburn,52,F,wheelersarah@example.com,2025-07-15,Standard,Yes,,,,T0492,2024-01-20,7.0,Tablet,199.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0164,Good variety but app is slow.,Neutral,T0054,2024-10-23,10.0,Laptop,199.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0164,Good variety but app is slow.,Neutral,T0161,2025-08-04,13.0,Mobile,299.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0164,Good variety but app is slow.,Neutral,T0440,2023-10-31,20.0,Mobile,299.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0164,Good variety but app is slow.,Neutral,T0479,2024-09-20,35.0,Tablet,399.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0241,Good variety but app is slow.,Neutral,T0054,2024-10-23,10.0,Laptop,199.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0241,Good variety but app is slow.,Neutral,T0161,2025-08-04,13.0,Mobile,299.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0241,Good variety but app is slow.,Neutral,T0440,2023-10-31,20.0,Mobile,299.0
+92,Rebecca Smith,44,F,kenneth76@example.net,2023-08-22,Premium,No,F0241,Good variety but app is slow.,Neutral,T0479,2024-09-20,35.0,Tablet,399.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0103,"Great content, I love it!",Negative,T0094,2025-02-24,34.0,Laptop,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0103,"Great content, I love it!",Negative,T0272,2024-06-20,12.0,Mobile,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0103,"Great content, I love it!",Negative,T0358,2025-08-07,20.0,Tablet,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0103,"Great content, I love it!",Negative,T0387,2023-10-31,33.0,Mobile,299.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0121,"Great content, I love it!",Neutral,T0094,2025-02-24,34.0,Laptop,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0121,"Great content, I love it!",Neutral,T0272,2024-06-20,12.0,Mobile,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0121,"Great content, I love it!",Neutral,T0358,2025-08-07,20.0,Tablet,199.0
+93,Adam Nichols,54,M,ujohnson@example.org,2025-06-07,Basic,Yes,F0121,"Great content, I love it!",Neutral,T0387,2023-10-31,33.0,Mobile,299.0
+94,Christopher Kline,35,F,pamela15@example.net,2024-10-02,Basic,No,,,,T0168,2025-06-26,40.0,Tablet,299.0
+94,Christopher Kline,35,F,pamela15@example.net,2024-10-02,Basic,No,,,,T0246,2025-01-01,17.0,Tablet,199.0
+94,Christopher Kline,35,F,pamela15@example.net,2024-10-02,Basic,No,,,,T0430,2023-12-05,28.0,Tablet,199.0
+95,Steven Taylor,45,M,yhood@example.org,2024-04-04,Premium,Yes,F0144,"Great content, I love it!",Neutral,T0231,2024-09-29,37.0,Mobile,499.0
+95,Steven Taylor,45,M,yhood@example.org,2024-04-04,Premium,Yes,F0144,"Great content, I love it!",Neutral,T0450,2024-05-11,32.0,Laptop,299.0
+95,Steven Taylor,45,M,yhood@example.org,2024-04-04,Premium,Yes,F0144,"Great content, I love it!",Neutral,T0480,2023-09-13,25.0,Laptop,299.0
+96,James Johnson,54,F,sthomas@example.net,2024-01-09,Premium,No,F0055,"Hardly any new movies, I cancelled.",Positive,T0441,2024-12-06,33.0,Laptop,399.0
+97,Ronald Mcguire,32,M,watkinsashley@example.com,2023-12-26,Basic,No,F0028,Too expensive for what it offers.,Neutral,T0017,2025-06-29,1.0,Mobile,499.0
+97,Ronald Mcguire,32,M,watkinsashley@example.com,2023-12-26,Basic,No,F0028,Too expensive for what it offers.,Neutral,T0169,2024-04-21,19.0,Laptop,499.0
+97,Ronald Mcguire,32,M,watkinsashley@example.com,2023-12-26,Basic,No,F0203,"Great content, I love it!",Positive,T0017,2025-06-29,1.0,Mobile,499.0
+97,Ronald Mcguire,32,M,watkinsashley@example.com,2023-12-26,Basic,No,F0203,"Great content, I love it!",Positive,T0169,2024-04-21,19.0,Laptop,499.0
+98,Melissa Wilson,27,M,hortonedward@example.org,2021-12-09,Premium,No,F0049,Good variety but app is slow.,Negative,,,,,
+98,Melissa Wilson,27,M,hortonedward@example.org,2021-12-09,Premium,No,F0076,"Amazing shows, best streaming service!",Negative,,,,,
+98,Melissa Wilson,27,M,hortonedward@example.org,2021-12-09,Premium,No,F0125,Too expensive for what it offers.,Positive,,,,,
+98,Melissa Wilson,27,M,hortonedward@example.org,2021-12-09,Premium,No,F0298,"Decent experience, but can improve.",Negative,,,,,
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0037,Too expensive for what it offers.,Positive,T0046,2024-03-18,23.0,Tablet,499.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0037,Too expensive for what it offers.,Positive,T0185,2025-04-16,29.0,Laptop,399.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0037,Too expensive for what it offers.,Positive,T0199,2025-07-26,13.0,Tablet,399.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0037,Too expensive for what it offers.,Positive,T0344,2025-06-29,29.0,Tablet,199.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0213,Too expensive for what it offers.,Positive,T0046,2024-03-18,23.0,Tablet,499.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0213,Too expensive for what it offers.,Positive,T0185,2025-04-16,29.0,Laptop,399.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0213,Too expensive for what it offers.,Positive,T0199,2025-07-26,13.0,Tablet,399.0
+99,Kathleen Johnson,61,M,deanlaura@example.org,2020-12-17,Premium,No,F0213,Too expensive for what it offers.,Positive,T0344,2025-06-29,29.0,Tablet,199.0
+100,Mario Coleman,65,M,reynoldsjennifer@example.net,2022-08-05,Premium,No,,,,T0038,2025-07-13,13.0,Tablet,399.0
+100,Mario Coleman,65,M,reynoldsjennifer@example.net,2022-08-05,Premium,No,,,,T0066,2025-09-02,24.0,Tablet,199.0
+101,Micheal Smith,30,M,myersnathan@example.com,2024-09-21,Premium,Yes,,,,,,,,
+102,Jasmine Porter,25,F,nicholas00@example.com,2022-05-14,Premium,No,F0143,"Great content, I love it!",Negative,T0110,2024-03-17,6.0,TV,399.0
+102,Jasmine Porter,25,F,nicholas00@example.com,2022-05-14,Premium,No,F0238,Too expensive for what it offers.,Positive,T0110,2024-03-17,6.0,TV,399.0
+103,James Martinez,35,F,hendersonrachel@example.org,2021-06-03,Basic,Yes,,,,,,,,
+104,Elizabeth Sandoval,39,F,laura91@example.com,2021-02-04,Premium,No,,,,T0009,2024-08-05,21.0,Tablet,299.0
+104,Elizabeth Sandoval,39,F,laura91@example.com,2021-02-04,Premium,No,,,,T0328,2024-05-24,35.0,TV,399.0
+105,Roy Acosta,42,M,ochan@example.org,2021-03-04,Standard,No,F0084,"Decent experience, but can improve.",Positive,T0336,2025-03-09,29.0,Mobile,299.0
+105,Roy Acosta,42,M,ochan@example.org,2021-03-04,Standard,No,F0084,"Decent experience, but can improve.",Positive,T0414,2023-10-25,35.0,Mobile,299.0
+106,Andrew Estrada,51,M,cookregina@example.org,2022-06-11,Standard,Yes,F0011,Too expensive for what it offers.,Positive,T0467,2024-11-19,28.0,Tablet,299.0
+106,Andrew Estrada,51,M,cookregina@example.org,2022-06-11,Standard,Yes,F0011,Too expensive for what it offers.,Positive,T0490,2024-12-08,28.0,Mobile,499.0
+106,Andrew Estrada,51,M,cookregina@example.org,2022-06-11,Standard,Yes,F0033,"Decent experience, but can improve.",Negative,T0467,2024-11-19,28.0,Tablet,299.0
+106,Andrew Estrada,51,M,cookregina@example.org,2022-06-11,Standard,Yes,F0033,"Decent experience, but can improve.",Negative,T0490,2024-12-08,28.0,Mobile,499.0
+107,Jeremy Cox,44,M,lauriegarza@example.net,2021-06-26,Standard,No,F0158,"Great content, I love it!",Positive,T0176,2024-08-10,28.0,TV,299.0
+108,Joseph Russo,48,F,browncourtney@example.net,2022-02-08,Basic,No,F0089,Good variety but app is slow.,Negative,T0342,2025-07-26,10.0,TV,199.0
+109,Bethany Nunez,27,F,kimberly19@example.org,2024-07-24,Basic,No,,,,T0357,2024-06-07,17.0,Laptop,399.0
+109,Bethany Nunez,27,F,kimberly19@example.org,2024-07-24,Basic,No,,,,T0376,2024-01-26,29.0,TV,499.0
+110,John Williams,62,F,kathyhaley@example.com,2021-08-04,Premium,No,F0002,"Great content, I love it!",Positive,,,,,
+110,John Williams,62,F,kathyhaley@example.com,2021-08-04,Premium,No,F0181,Too expensive for what it offers.,Neutral,,,,,
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0183,Too expensive for what it offers.,Positive,T0197,2025-08-06,3.0,Mobile,399.0
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0183,Too expensive for what it offers.,Positive,T0198,2023-10-31,3.0,Tablet,399.0
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0208,"Hardly any new movies, I cancelled.",Negative,T0197,2025-08-06,3.0,Mobile,399.0
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0208,"Hardly any new movies, I cancelled.",Negative,T0198,2023-10-31,3.0,Tablet,399.0
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0221,"Hardly any new movies, I cancelled.",Positive,T0197,2025-08-06,3.0,Mobile,399.0
+111,Dr. Matthew Davis,23,M,michael65@example.org,2021-06-21,Basic,No,F0221,"Hardly any new movies, I cancelled.",Positive,T0198,2023-10-31,3.0,Tablet,399.0
+112,Charles Pearson,27,F,melanie83@example.org,2023-11-06,Premium,No,F0177,Too expensive for what it offers.,Positive,T0365,2024-08-26,40.0,Laptop,399.0
+112,Charles Pearson,27,F,melanie83@example.org,2023-11-06,Premium,No,F0177,Too expensive for what it offers.,Positive,T0384,2024-03-29,22.0,Mobile,499.0
+113,Toni Avila,53,M,derekwarner@example.com,2025-04-20,Premium,Yes,,,,T0471,2024-02-19,19.0,Mobile,199.0
+114,Sonya Yates,33,M,probertson@example.net,2022-05-19,Basic,Yes,,,,T0188,2024-06-22,24.0,TV,299.0
+115,Eric Booth,24,M,millerrobert@example.org,2025-04-23,Basic,Yes,F0079,"Hardly any new movies, I cancelled.",Negative,T0116,2025-02-14,19.0,Laptop,399.0
+115,Eric Booth,24,M,millerrobert@example.org,2025-04-23,Basic,Yes,F0079,"Hardly any new movies, I cancelled.",Negative,T0292,2023-11-27,39.0,Mobile,299.0
+116,William Cordova,43,F,michaelgray@example.org,2020-12-27,Basic,Yes,,,,T0257,2025-03-21,21.0,Tablet,499.0
+117,Christian Taylor MD,46,F,jasminemcmillan@example.com,2023-10-14,Basic,No,,,,T0383,2025-02-22,21.0,TV,399.0
+117,Christian Taylor MD,46,F,jasminemcmillan@example.com,2023-10-14,Basic,No,,,,T0453,2023-12-18,32.0,Mobile,199.0
+118,Tamara Harding,27,F,fletchermichelle@example.com,2022-06-21,Basic,No,F0014,Good variety but app is slow.,Neutral,T0347,2023-11-01,19.0,Mobile,299.0
+118,Tamara Harding,27,F,fletchermichelle@example.com,2022-06-21,Basic,No,F0218,"Amazing shows, best streaming service!",Neutral,T0347,2023-11-01,19.0,Mobile,299.0
+119,Cynthia Mitchell,28,F,rstewart@example.net,2021-11-19,Standard,No,F0145,"Great content, I love it!",Neutral,T0090,2024-10-14,34.0,Mobile,499.0
+119,Cynthia Mitchell,28,F,rstewart@example.net,2021-11-19,Standard,No,F0145,"Great content, I love it!",Neutral,T0213,2025-08-26,29.0,Tablet,199.0
+119,Cynthia Mitchell,28,F,rstewart@example.net,2021-11-19,Standard,No,F0145,"Great content, I love it!",Neutral,T0333,2025-04-26,38.0,Laptop,199.0
+120,Erica Butler,51,M,jonesamber@example.org,2023-06-27,Standard,No,,,,T0053,2024-09-26,24.0,Tablet,399.0
+120,Erica Butler,51,M,jonesamber@example.org,2023-06-27,Standard,No,,,,T0152,2024-03-19,11.0,Tablet,299.0
+121,Anthony Collins,57,M,jessica36@example.net,2024-02-22,Standard,No,,,,,,,,
+122,Erin Hurst,65,M,eric74@example.com,2023-10-07,Premium,No,F0016,"Hardly any new movies, I cancelled.",Negative,T0270,2024-07-21,4.0,Mobile,199.0
+123,Latoya Copeland,64,F,kwhite@example.net,2022-07-06,Premium,No,F0015,"Decent experience, but can improve.",Neutral,T0096,2024-02-22,6.0,Tablet,399.0
+123,Latoya Copeland,64,F,kwhite@example.net,2022-07-06,Premium,No,F0142,"Hardly any new movies, I cancelled.",Positive,T0096,2024-02-22,6.0,Tablet,399.0
+123,Latoya Copeland,64,F,kwhite@example.net,2022-07-06,Premium,No,F0179,Good variety but app is slow.,Neutral,T0096,2024-02-22,6.0,Tablet,399.0
+124,Amber Klein,24,F,reginaserrano@example.org,2022-01-04,Basic,Yes,F0204,"Amazing shows, best streaming service!",Negative,T0323,2024-11-29,11.0,Mobile,499.0
+124,Amber Klein,24,F,reginaserrano@example.org,2022-01-04,Basic,Yes,F0204,"Amazing shows, best streaming service!",Negative,T0392,2024-10-03,37.0,TV,499.0
+125,Adrian Skinner,53,M,samanthabates@example.net,2023-10-06,Basic,Yes,F0159,Good variety but app is slow.,Negative,,,,,
+126,David Lopez,61,F,briancampbell@example.com,2021-05-12,Basic,Yes,F0229,"Great content, I love it!",Positive,T0228,2025-02-02,18.0,Tablet,499.0
+127,Carl Henry,18,F,roberta56@example.org,2023-06-05,Basic,Yes,F0150,"Amazing shows, best streaming service!",Positive,,,,,
+127,Carl Henry,18,F,roberta56@example.org,2023-06-05,Basic,Yes,F0207,Good variety but app is slow.,Positive,,,,,
+127,Carl Henry,18,F,roberta56@example.org,2023-06-05,Basic,Yes,F0212,Good variety but app is slow.,Positive,,,,,
+128,Cameron Harris,43,F,csoto@example.com,2021-09-01,Basic,Yes,F0132,Good variety but app is slow.,Positive,T0388,2024-02-16,23.0,Mobile,499.0
+129,Jonathan Peterson,26,F,eingram@example.org,2025-07-31,Standard,No,F0067,"Decent experience, but can improve.",Negative,T0051,2024-09-10,30.0,Tablet,399.0
+129,Jonathan Peterson,26,F,eingram@example.org,2025-07-31,Standard,No,F0067,"Decent experience, but can improve.",Negative,T0245,2024-09-03,15.0,Laptop,299.0
+129,Jonathan Peterson,26,F,eingram@example.org,2025-07-31,Standard,No,F0067,"Decent experience, but can improve.",Negative,T0312,2025-02-15,1.0,Laptop,399.0
+130,Michael Briggs,53,F,fanderson@example.org,2023-12-26,Basic,No,F0295,"Hardly any new movies, I cancelled.",Positive,T0259,2024-07-01,7.0,Laptop,299.0
+130,Michael Briggs,53,F,fanderson@example.org,2023-12-26,Basic,No,F0295,"Hardly any new movies, I cancelled.",Positive,T0449,2024-08-04,11.0,Laptop,199.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0165,"Great content, I love it!",Positive,T0083,2025-03-24,8.0,Tablet,299.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0165,"Great content, I love it!",Positive,T0172,2024-12-03,16.0,Mobile,199.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0165,"Great content, I love it!",Positive,T0355,2024-09-24,13.0,Tablet,499.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0248,Good variety but app is slow.,Negative,T0083,2025-03-24,8.0,Tablet,299.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0248,Good variety but app is slow.,Negative,T0172,2024-12-03,16.0,Mobile,199.0
+131,Jonathon Phillips,26,F,vhodge@example.org,2022-10-11,Basic,No,F0248,Good variety but app is slow.,Negative,T0355,2024-09-24,13.0,Tablet,499.0
+132,Ian Reyes,32,M,smithkurt@example.com,2025-03-27,Basic,Yes,F0070,"Amazing shows, best streaming service!",Neutral,T0468,2024-12-08,39.0,Mobile,299.0
+132,Ian Reyes,32,M,smithkurt@example.com,2025-03-27,Basic,Yes,F0124,"Hardly any new movies, I cancelled.",Positive,T0468,2024-12-08,39.0,Mobile,299.0
+133,Janet Reed,61,F,victoriaray@example.org,2025-03-18,Premium,Yes,F0003,"Amazing shows, best streaming service!",Negative,T0158,2025-05-22,32.0,Tablet,299.0
+133,Janet Reed,61,F,victoriaray@example.org,2025-03-18,Premium,Yes,F0008,Too expensive for what it offers.,Neutral,T0158,2025-05-22,32.0,Tablet,299.0
+134,Steven Gray,57,M,alexis30@example.org,2022-08-07,Premium,Yes,F0292,"Amazing shows, best streaming service!",Negative,T0222,2025-06-26,32.0,Tablet,299.0
+134,Steven Gray,57,M,alexis30@example.org,2022-08-07,Premium,Yes,F0292,"Amazing shows, best streaming service!",Negative,T0273,2024-01-29,19.0,TV,199.0
+134,Steven Gray,57,M,alexis30@example.org,2022-08-07,Premium,Yes,F0292,"Amazing shows, best streaming service!",Negative,T0470,2025-06-13,32.0,Laptop,199.0
+135,Kyle Wade,43,M,kristinaestrada@example.org,2023-05-06,Standard,Yes,F0249,"Hardly any new movies, I cancelled.",Neutral,T0278,2025-04-06,11.0,TV,399.0
+136,Edwin Harper,23,M,lewisrobert@example.org,2023-07-02,Premium,No,F0095,"Decent experience, but can improve.",Positive,T0072,2023-11-28,38.0,TV,399.0
+137,Sarah Norton,55,M,raymondholmes@example.org,2022-12-09,Basic,Yes,F0199,Too expensive for what it offers.,Neutral,T0154,2024-08-21,39.0,Laptop,299.0
+137,Sarah Norton,55,M,raymondholmes@example.org,2022-12-09,Basic,Yes,F0270,"Amazing shows, best streaming service!",Neutral,T0154,2024-08-21,39.0,Laptop,299.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0157,Too expensive for what it offers.,Positive,T0093,2024-09-29,26.0,Laptop,399.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0157,Too expensive for what it offers.,Positive,T0097,2025-07-22,14.0,Laptop,499.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0157,Too expensive for what it offers.,Positive,T0403,2024-01-19,35.0,Mobile,199.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0180,"Great content, I love it!",Negative,T0093,2024-09-29,26.0,Laptop,399.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0180,"Great content, I love it!",Negative,T0097,2025-07-22,14.0,Laptop,499.0
+138,Mr. Dennis Huff,50,F,wcompton@example.org,2021-12-13,Premium,No,F0180,"Great content, I love it!",Negative,T0403,2024-01-19,35.0,Mobile,199.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0023,"Great content, I love it!",Negative,T0086,2025-02-22,5.0,Laptop,499.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0023,"Great content, I love it!",Negative,T0101,2023-11-07,25.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0023,"Great content, I love it!",Negative,T0166,2023-09-25,40.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0023,"Great content, I love it!",Negative,T0413,2024-02-01,7.0,Tablet,199.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0254,Good variety but app is slow.,Positive,T0086,2025-02-22,5.0,Laptop,499.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0254,Good variety but app is slow.,Positive,T0101,2023-11-07,25.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0254,Good variety but app is slow.,Positive,T0166,2023-09-25,40.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0254,Good variety but app is slow.,Positive,T0413,2024-02-01,7.0,Tablet,199.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0290,"Hardly any new movies, I cancelled.",Negative,T0086,2025-02-22,5.0,Laptop,499.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0290,"Hardly any new movies, I cancelled.",Negative,T0101,2023-11-07,25.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0290,"Hardly any new movies, I cancelled.",Negative,T0166,2023-09-25,40.0,TV,399.0
+139,Ariana Marshall,19,M,boneal@example.net,2022-05-03,Standard,Yes,F0290,"Hardly any new movies, I cancelled.",Negative,T0413,2024-02-01,7.0,Tablet,199.0
+140,Jake Ruiz,58,M,nelliott@example.com,2024-12-14,Basic,No,F0022,"Decent experience, but can improve.",Positive,T0398,2025-05-31,7.0,Mobile,199.0
+140,Jake Ruiz,58,M,nelliott@example.com,2024-12-14,Basic,No,F0022,"Decent experience, but can improve.",Positive,T0404,2025-07-01,24.0,TV,499.0
+140,Jake Ruiz,58,M,nelliott@example.com,2024-12-14,Basic,No,F0217,Too expensive for what it offers.,Negative,T0398,2025-05-31,7.0,Mobile,199.0
+140,Jake Ruiz,58,M,nelliott@example.com,2024-12-14,Basic,No,F0217,Too expensive for what it offers.,Negative,T0404,2025-07-01,24.0,TV,499.0
+141,Angela Smith,44,M,amanda58@example.net,2025-06-21,Basic,No,,,,,,,,
+142,Kathy Dunn,42,M,natalieburns@example.net,2023-09-15,Standard,No,F0074,"Decent experience, but can improve.",Neutral,,,,,
+142,Kathy Dunn,42,M,natalieburns@example.net,2023-09-15,Standard,No,F0131,Good variety but app is slow.,Negative,,,,,
+142,Kathy Dunn,42,M,natalieburns@example.net,2023-09-15,Standard,No,F0272,"Great content, I love it!",Positive,,,,,
+143,Edwin Johnson,27,F,kristaclark@example.org,2021-03-26,Premium,No,,,,T0063,2025-08-09,9.0,TV,399.0
+143,Edwin Johnson,27,F,kristaclark@example.org,2021-03-26,Premium,No,,,,T0203,2024-04-22,2.0,TV,299.0
+143,Edwin Johnson,27,F,kristaclark@example.org,2021-03-26,Premium,No,,,,T0307,2024-03-18,23.0,TV,399.0
+143,Edwin Johnson,27,F,kristaclark@example.org,2021-03-26,Premium,No,,,,T0373,2024-11-24,0.0,Laptop,499.0
+144,Deborah Wright,35,F,michaelgonzalez@example.org,2021-04-10,Standard,No,,,,T0321,2024-06-15,15.0,TV,199.0
+145,Elizabeth Jennings,59,M,ntaylor@example.com,2022-04-26,Standard,No,,,,T0391,2023-11-24,35.0,TV,399.0
+146,John Hoover,36,M,gromero@example.org,2024-05-29,Premium,No,,,,T0439,2025-08-16,29.0,Tablet,499.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0162,Good variety but app is slow.,Neutral,T0277,2024-04-01,12.0,Tablet,399.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0162,Good variety but app is slow.,Neutral,T0352,2023-12-10,1.0,Mobile,399.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0162,Good variety but app is slow.,Neutral,T0408,2024-08-03,20.0,Tablet,399.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0163,"Amazing shows, best streaming service!",Negative,T0277,2024-04-01,12.0,Tablet,399.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0163,"Amazing shows, best streaming service!",Negative,T0352,2023-12-10,1.0,Mobile,399.0
+147,Aaron Dominguez,24,F,wgoodwin@example.net,2022-04-17,Basic,No,F0163,"Amazing shows, best streaming service!",Negative,T0408,2024-08-03,20.0,Tablet,399.0
+148,Holly Taylor,38,F,cynthiafernandez@example.org,2021-08-30,Premium,No,,,,T0047,2023-09-09,30.0,Laptop,299.0
+148,Holly Taylor,38,F,cynthiafernandez@example.org,2021-08-30,Premium,No,,,,T0214,2025-03-09,30.0,Mobile,199.0
+148,Holly Taylor,38,F,cynthiafernandez@example.org,2021-08-30,Premium,No,,,,T0348,2025-04-09,24.0,Tablet,399.0
+149,Lawrence Craig,47,M,keithmartin@example.com,2021-06-19,Basic,No,F0030,Too expensive for what it offers.,Positive,T0071,2025-07-06,0.0,Laptop,299.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0017,"Amazing shows, best streaming service!",Negative,T0419,2024-02-27,0.0,Laptop,299.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0017,"Amazing shows, best streaming service!",Negative,T0469,2024-12-16,8.0,Mobile,399.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0017,"Amazing shows, best streaming service!",Negative,T0478,2024-01-07,29.0,TV,399.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0186,"Great content, I love it!",Neutral,T0419,2024-02-27,0.0,Laptop,299.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0186,"Great content, I love it!",Neutral,T0469,2024-12-16,8.0,Mobile,399.0
+150,Susan Rocha,39,M,fcarpenter@example.com,2022-08-09,Basic,Yes,F0186,"Great content, I love it!",Neutral,T0478,2024-01-07,29.0,TV,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0147,"Decent experience, but can improve.",Neutral,T0045,2025-03-17,8.0,Tablet,499.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0147,"Decent experience, but can improve.",Neutral,T0255,2025-02-20,7.0,Mobile,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0147,"Decent experience, but can improve.",Neutral,T0263,2023-10-29,3.0,TV,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0147,"Decent experience, but can improve.",Neutral,T0314,2025-08-30,12.0,TV,299.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0161,Good variety but app is slow.,Neutral,T0045,2025-03-17,8.0,Tablet,499.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0161,Good variety but app is slow.,Neutral,T0255,2025-02-20,7.0,Mobile,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0161,Good variety but app is slow.,Neutral,T0263,2023-10-29,3.0,TV,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0161,Good variety but app is slow.,Neutral,T0314,2025-08-30,12.0,TV,299.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0187,Good variety but app is slow.,Neutral,T0045,2025-03-17,8.0,Tablet,499.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0187,Good variety but app is slow.,Neutral,T0255,2025-02-20,7.0,Mobile,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0187,Good variety but app is slow.,Neutral,T0263,2023-10-29,3.0,TV,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0187,Good variety but app is slow.,Neutral,T0314,2025-08-30,12.0,TV,299.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0300,"Hardly any new movies, I cancelled.",Negative,T0045,2025-03-17,8.0,Tablet,499.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0300,"Hardly any new movies, I cancelled.",Negative,T0255,2025-02-20,7.0,Mobile,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0300,"Hardly any new movies, I cancelled.",Negative,T0263,2023-10-29,3.0,TV,399.0
+151,Jonathan Hamilton,52,M,markchavez@example.com,2023-04-13,Premium,Yes,F0300,"Hardly any new movies, I cancelled.",Negative,T0314,2025-08-30,12.0,TV,299.0
+152,Kyle Gibson,41,M,victoriabell@example.net,2024-06-12,Premium,No,F0288,"Hardly any new movies, I cancelled.",Neutral,,,,,
+153,Jason Chen,44,M,ashley32@example.com,2025-01-30,Premium,Yes,F0137,"Decent experience, but can improve.",Neutral,T0133,2023-12-05,4.0,TV,499.0
+153,Jason Chen,44,M,ashley32@example.com,2025-01-30,Premium,Yes,F0137,"Decent experience, but can improve.",Neutral,T0378,2024-04-12,11.0,Laptop,399.0
+154,Brad Cohen,29,M,uhahn@example.net,2024-09-30,Standard,No,F0001,"Amazing shows, best streaming service!",Positive,T0118,2025-07-19,9.0,Laptop,399.0
+155,Joel Edwards,43,M,amandahiggins@example.org,2023-09-19,Basic,Yes,,,,T0295,2024-02-16,3.0,Mobile,499.0
+156,Deborah Williams,39,M,reynoldsjames@example.org,2025-04-22,Standard,No,F0080,Too expensive for what it offers.,Negative,T0160,2024-08-03,16.0,TV,499.0
+156,Deborah Williams,39,M,reynoldsjames@example.org,2025-04-22,Standard,No,F0178,"Decent experience, but can improve.",Negative,T0160,2024-08-03,16.0,TV,499.0
+157,Christina Graham,32,F,eric52@example.com,2021-11-17,Standard,No,,,,T0233,2024-02-04,19.0,Laptop,199.0
+157,Christina Graham,32,F,eric52@example.com,2021-11-17,Standard,No,,,,T0397,2024-01-12,17.0,Laptop,199.0
+157,Christina Graham,32,F,eric52@example.com,2021-11-17,Standard,No,,,,T0454,2023-11-10,2.0,TV,299.0
+158,Daniel Nguyen,38,M,taylordenise@example.net,2024-03-12,Premium,Yes,F0050,Too expensive for what it offers.,Positive,,,,,
+159,Alexandria Rodriguez,64,M,jhall@example.org,2022-03-17,Basic,No,,,,T0202,2024-06-23,14.0,Mobile,499.0
+160,Rachel Peters,52,F,kmendez@example.org,2025-06-24,Premium,Yes,F0231,"Decent experience, but can improve.",Neutral,T0144,2024-02-24,28.0,Laptop,399.0
+161,Dennis Fischer,47,M,franklin50@example.org,2024-10-20,Standard,Yes,F0122,"Great content, I love it!",Neutral,,,,,
+161,Dennis Fischer,47,M,franklin50@example.org,2024-10-20,Standard,Yes,F0156,"Amazing shows, best streaming service!",Positive,,,,,
+162,Colleen Kelly,34,M,stephensondavid@example.net,2024-06-26,Standard,Yes,F0031,"Decent experience, but can improve.",Neutral,,,,,
+162,Colleen Kelly,34,M,stephensondavid@example.net,2024-06-26,Standard,Yes,F0219,"Hardly any new movies, I cancelled.",Neutral,,,,,
+162,Colleen Kelly,34,M,stephensondavid@example.net,2024-06-26,Standard,Yes,F0226,"Amazing shows, best streaming service!",Positive,,,,,
+162,Colleen Kelly,34,M,stephensondavid@example.net,2024-06-26,Standard,Yes,F0284,Too expensive for what it offers.,Neutral,,,,,
+163,Stephanie Clark,40,M,waltertammy@example.net,2024-09-10,Premium,No,,,,T0068,2024-07-23,12.0,TV,499.0
+164,Andres Garcia,37,F,kleinpatrick@example.org,2020-12-02,Standard,No,,,,T0164,2024-03-27,1.0,Mobile,499.0
+165,Kristina Contreras,25,F,guzmanalbert@example.com,2024-12-06,Standard,No,F0127,"Decent experience, but can improve.",Negative,T0050,2025-06-28,13.0,TV,399.0
+165,Kristina Contreras,25,F,guzmanalbert@example.com,2024-12-06,Standard,No,F0200,"Amazing shows, best streaming service!",Negative,T0050,2025-06-28,13.0,TV,399.0
+166,Carolyn Johnson,51,F,riggsjoanna@example.com,2025-07-23,Premium,No,,,,T0044,2025-07-25,8.0,Tablet,199.0
+166,Carolyn Johnson,51,F,riggsjoanna@example.com,2025-07-23,Premium,No,,,,T0317,2025-01-25,33.0,Laptop,199.0
+167,Ashley Sullivan,36,M,hfrancis@example.net,2023-11-09,Premium,Yes,F0072,Too expensive for what it offers.,Neutral,T0139,2024-01-10,13.0,Mobile,299.0
+167,Ashley Sullivan,36,M,hfrancis@example.net,2023-11-09,Premium,Yes,F0072,Too expensive for what it offers.,Neutral,T0140,2023-12-23,1.0,Mobile,199.0
+168,Phillip Nelson,65,F,thomas91@example.net,2024-08-27,Standard,No,F0193,"Amazing shows, best streaming service!",Positive,T0048,2024-08-06,13.0,Laptop,499.0
+168,Phillip Nelson,65,F,thomas91@example.net,2024-08-27,Standard,No,F0193,"Amazing shows, best streaming service!",Positive,T0269,2024-08-21,3.0,Laptop,399.0
+169,Kathleen Smith,37,M,qaguilar@example.com,2022-03-25,Premium,No,,,,T0410,2024-06-22,7.0,Laptop,299.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0044,Good variety but app is slow.,Positive,T0137,2025-01-02,20.0,Mobile,499.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0044,Good variety but app is slow.,Positive,T0162,2024-06-14,10.0,Tablet,499.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0171,"Hardly any new movies, I cancelled.",Negative,T0137,2025-01-02,20.0,Mobile,499.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0171,"Hardly any new movies, I cancelled.",Negative,T0162,2024-06-14,10.0,Tablet,499.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0283,"Hardly any new movies, I cancelled.",Neutral,T0137,2025-01-02,20.0,Mobile,499.0
+170,Bradley Mccall,34,M,nelsonmelinda@example.com,2020-09-18,Basic,No,F0283,"Hardly any new movies, I cancelled.",Neutral,T0162,2024-06-14,10.0,Tablet,499.0
+171,Peter Wiley,33,M,roger20@example.org,2023-04-22,Premium,Yes,,,,T0227,2024-06-26,27.0,Mobile,299.0
+171,Peter Wiley,33,M,roger20@example.org,2023-04-22,Premium,Yes,,,,T0304,2024-05-12,29.0,Tablet,399.0
+172,Dawn Rogers,47,M,adamspaul@example.com,2022-09-27,Standard,Yes,F0126,"Great content, I love it!",Neutral,T0201,2025-04-15,39.0,Laptop,299.0
+172,Dawn Rogers,47,M,adamspaul@example.com,2022-09-27,Standard,Yes,F0126,"Great content, I love it!",Neutral,T0400,2024-03-19,16.0,Tablet,199.0
+173,Jessica Dawson,24,M,ariel37@example.net,2022-10-08,Basic,Yes,F0057,"Decent experience, but can improve.",Negative,,,,,
+174,Kari Meyers,30,F,danieldeleon@example.com,2021-12-29,Basic,No,,,,T0095,2025-03-22,1.0,Tablet,399.0
+175,Leslie Rose,27,M,priscilla33@example.com,2021-11-25,Standard,Yes,,,,T0225,2023-12-27,21.0,Mobile,199.0
+176,Pamela Dillon,27,F,dawn78@example.net,2023-08-06,Basic,Yes,F0197,"Great content, I love it!",Neutral,T0055,2025-05-06,11.0,TV,299.0
+177,Patrick Maldonado,19,M,melvin28@example.org,2025-02-26,Basic,Yes,,,,T0186,2025-07-06,32.0,TV,499.0
+177,Patrick Maldonado,19,M,melvin28@example.org,2025-02-26,Basic,Yes,,,,T0412,2024-08-31,35.0,TV,299.0
+178,Adrienne Franklin,42,M,crystalwalters@example.com,2021-04-04,Standard,No,F0046,"Great content, I love it!",Positive,,,,,
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0176,Good variety but app is slow.,Positive,T0031,2024-09-02,24.0,Mobile,299.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0176,Good variety but app is slow.,Positive,T0059,2024-02-29,13.0,Laptop,299.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0176,Good variety but app is slow.,Positive,T0281,2025-05-31,10.0,Laptop,399.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0176,Good variety but app is slow.,Positive,T0493,2024-04-25,17.0,Laptop,199.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0294,Too expensive for what it offers.,Neutral,T0031,2024-09-02,24.0,Mobile,299.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0294,Too expensive for what it offers.,Neutral,T0059,2024-02-29,13.0,Laptop,299.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0294,Too expensive for what it offers.,Neutral,T0281,2025-05-31,10.0,Laptop,399.0
+179,Loretta Patterson,46,M,lsparks@example.org,2024-02-11,Standard,No,F0294,Too expensive for what it offers.,Neutral,T0493,2024-04-25,17.0,Laptop,199.0
+180,Jason Blackburn,38,F,vicki57@example.com,2023-01-07,Basic,No,F0155,"Great content, I love it!",Negative,T0039,2025-05-07,1.0,Mobile,199.0
+180,Jason Blackburn,38,F,vicki57@example.com,2023-01-07,Basic,No,F0155,"Great content, I love it!",Negative,T0106,2024-04-19,3.0,Mobile,399.0
+181,Kyle Jones,24,M,johnnelson@example.com,2022-06-27,Standard,No,F0082,Good variety but app is slow.,Negative,T0237,2024-07-18,29.0,Mobile,399.0
+181,Kyle Jones,24,M,johnnelson@example.com,2022-06-27,Standard,No,F0082,Good variety but app is slow.,Negative,T0341,2023-09-13,40.0,Tablet,299.0
+182,Mrs. Jennifer Allen,48,M,pweaver@example.net,2022-10-13,Basic,Yes,F0269,"Great content, I love it!",Neutral,T0132,2024-09-04,19.0,Laptop,299.0
+182,Mrs. Jennifer Allen,48,M,pweaver@example.net,2022-10-13,Basic,Yes,F0269,"Great content, I love it!",Neutral,T0338,2024-03-13,1.0,Tablet,499.0
+183,Keith Avila,49,F,rosslaura@example.net,2025-03-08,Premium,No,,,,T0025,2024-11-23,40.0,Laptop,199.0
+183,Keith Avila,49,F,rosslaura@example.net,2025-03-08,Premium,No,,,,T0226,2024-07-03,14.0,Laptop,299.0
+183,Keith Avila,49,F,rosslaura@example.net,2025-03-08,Premium,No,,,,T0249,2023-09-24,19.0,TV,499.0
+183,Keith Avila,49,F,rosslaura@example.net,2025-03-08,Premium,No,,,,T0335,2024-04-20,19.0,Mobile,499.0
+184,Holly Gonzalez,31,M,maxwellperez@example.com,2024-09-26,Basic,Yes,,,,T0114,2025-01-30,8.0,Mobile,199.0
+184,Holly Gonzalez,31,M,maxwellperez@example.com,2024-09-26,Basic,Yes,,,,T0457,2025-03-06,15.0,Tablet,299.0
+185,Patricia Holland,51,M,regina36@example.com,2021-10-31,Basic,Yes,,,,T0258,2025-08-29,23.0,Laptop,399.0
+185,Patricia Holland,51,M,regina36@example.com,2021-10-31,Basic,Yes,,,,T0289,2024-11-30,34.0,TV,399.0
+185,Patricia Holland,51,M,regina36@example.com,2021-10-31,Basic,Yes,,,,T0293,2024-06-10,16.0,Mobile,199.0
+185,Patricia Holland,51,M,regina36@example.com,2021-10-31,Basic,Yes,,,,T0311,2024-08-30,14.0,Laptop,199.0
+185,Patricia Holland,51,M,regina36@example.com,2021-10-31,Basic,Yes,,,,T0477,2025-05-27,31.0,Tablet,199.0
+186,Miranda Patterson,22,F,tgalloway@example.org,2023-08-28,Premium,No,,,,T0364,2023-11-07,7.0,Laptop,299.0
+187,Scott Anderson,36,M,clong@example.org,2024-05-23,Premium,No,F0109,"Hardly any new movies, I cancelled.",Negative,T0349,2024-05-26,31.0,Laptop,399.0
+187,Scott Anderson,36,M,clong@example.org,2024-05-23,Premium,No,F0109,"Hardly any new movies, I cancelled.",Negative,T0363,2023-12-09,32.0,TV,199.0
+187,Scott Anderson,36,M,clong@example.org,2024-05-23,Premium,No,F0109,"Hardly any new movies, I cancelled.",Negative,T0495,2024-12-17,25.0,Laptop,299.0
+188,Eric Davidson,38,M,jenniferjones@example.com,2023-04-10,Basic,Yes,F0244,Too expensive for what it offers.,Negative,,,,,
+189,Thomas Tucker,54,M,walkerjacob@example.com,2022-05-11,Premium,No,F0251,Good variety but app is slow.,Neutral,T0163,2024-06-03,39.0,Tablet,399.0
+189,Thomas Tucker,54,M,walkerjacob@example.com,2022-05-11,Premium,No,F0251,Good variety but app is slow.,Neutral,T0191,2024-12-30,4.0,Laptop,199.0
+189,Thomas Tucker,54,M,walkerjacob@example.com,2022-05-11,Premium,No,F0251,Good variety but app is slow.,Neutral,T0315,2024-04-30,40.0,Mobile,499.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0093,"Amazing shows, best streaming service!",Negative,T0007,2024-04-27,8.0,Mobile,399.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0093,"Amazing shows, best streaming service!",Negative,T0156,2024-01-02,27.0,Tablet,299.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0096,"Amazing shows, best streaming service!",Negative,T0007,2024-04-27,8.0,Mobile,399.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0096,"Amazing shows, best streaming service!",Negative,T0156,2024-01-02,27.0,Tablet,299.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0279,Good variety but app is slow.,Neutral,T0007,2024-04-27,8.0,Mobile,399.0
+190,Joseph Bates,42,M,toddsimpson@example.com,2021-03-30,Basic,No,F0279,Good variety but app is slow.,Neutral,T0156,2024-01-02,27.0,Tablet,299.0
+191,Daniel Smith,33,M,elizabeth35@example.com,2023-11-06,Standard,Yes,,,,,,,,
+192,Mallory Petersen,18,M,williamhernandez@example.org,2021-02-20,Premium,No,,,,T0184,2024-11-04,12.0,Mobile,199.0
+193,Thomas David,35,F,fjacobs@example.net,2021-03-23,Premium,Yes,F0260,Good variety but app is slow.,Negative,T0177,2025-08-11,39.0,TV,199.0
+194,Charles Ritter,43,M,ifranklin@example.com,2023-04-30,Premium,Yes,,,,T0015,2024-05-18,0.0,TV,499.0
+195,Brittany Smith,25,M,palmershawn@example.com,2025-03-07,Basic,Yes,,,,,,,,
+196,Taylor Briggs,24,M,joann77@example.com,2024-06-09,Basic,Yes,F0129,"Amazing shows, best streaming service!",Positive,T0409,2024-12-16,7.0,Mobile,399.0
+197,Pam Johnson,47,F,zpaul@example.com,2023-12-15,Standard,Yes,F0230,"Great content, I love it!",Negative,T0170,2024-07-17,32.0,Tablet,499.0
+197,Pam Johnson,47,F,zpaul@example.com,2023-12-15,Standard,Yes,F0230,"Great content, I love it!",Negative,T0326,2024-06-12,3.0,Laptop,199.0
+197,Pam Johnson,47,F,zpaul@example.com,2023-12-15,Standard,Yes,F0230,"Great content, I love it!",Negative,T0474,2024-10-07,9.0,Tablet,299.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0047,"Decent experience, but can improve.",Negative,T0023,2023-09-20,2.0,TV,399.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0047,"Decent experience, but can improve.",Negative,T0241,2024-07-31,34.0,Laptop,499.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0047,"Decent experience, but can improve.",Negative,T0368,2025-07-29,21.0,Mobile,399.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0047,"Decent experience, but can improve.",Negative,T0455,2023-09-08,23.0,Laptop,299.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0106,"Decent experience, but can improve.",Negative,T0023,2023-09-20,2.0,TV,399.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0106,"Decent experience, but can improve.",Negative,T0241,2024-07-31,34.0,Laptop,499.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0106,"Decent experience, but can improve.",Negative,T0368,2025-07-29,21.0,Mobile,399.0
+198,Maria Roy,61,F,sanchezjanet@example.com,2023-09-14,Premium,No,F0106,"Decent experience, but can improve.",Negative,T0455,2023-09-08,23.0,Laptop,299.0
+199,Albert Cole,57,M,mspence@example.net,2023-10-14,Premium,No,,,,T0424,2024-09-17,7.0,Mobile,399.0
+200,William Lambert,32,M,pauldavis@example.net,2025-09-04,Basic,Yes,,,,T0423,2023-09-27,11.0,Laptop,399.0
+201,Antonio Young,65,M,kimberly88@example.org,2024-04-12,Basic,No,F0136,"Decent experience, but can improve.",Negative,T0229,2024-01-11,39.0,TV,199.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0134,"Decent experience, but can improve.",Negative,T0165,2024-04-05,15.0,TV,299.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0134,"Decent experience, but can improve.",Negative,T0380,2025-08-24,37.0,TV,499.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0134,"Decent experience, but can improve.",Negative,T0437,2023-12-30,10.0,Mobile,299.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0281,Too expensive for what it offers.,Neutral,T0165,2024-04-05,15.0,TV,299.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0281,Too expensive for what it offers.,Neutral,T0380,2025-08-24,37.0,TV,499.0
+202,Melissa Taylor,37,M,jeremy61@example.com,2023-10-23,Standard,No,F0281,Too expensive for what it offers.,Neutral,T0437,2023-12-30,10.0,Mobile,299.0
+203,Victoria Weaver,32,M,clopez@example.com,2021-04-28,Standard,Yes,,,,T0034,2024-11-14,20.0,TV,399.0
+203,Victoria Weaver,32,M,clopez@example.com,2021-04-28,Standard,Yes,,,,T0151,2023-11-25,14.0,Tablet,199.0
+203,Victoria Weaver,32,M,clopez@example.com,2021-04-28,Standard,Yes,,,,T0187,2023-12-02,14.0,Tablet,299.0
+203,Victoria Weaver,32,M,clopez@example.com,2021-04-28,Standard,Yes,,,,T0217,2025-05-22,17.0,Tablet,499.0
+203,Victoria Weaver,32,M,clopez@example.com,2021-04-28,Standard,Yes,,,,T0354,2023-10-06,1.0,Laptop,399.0
+204,Taylor King,39,M,suttonmichael@example.net,2020-11-07,Premium,Yes,,,,T0287,2023-11-18,8.0,Tablet,399.0
+205,Terrence Mcknight,35,F,mary43@example.org,2024-02-21,Basic,Yes,F0243,"Amazing shows, best streaming service!",Neutral,T0013,2024-05-17,15.0,Tablet,199.0
+205,Terrence Mcknight,35,F,mary43@example.org,2024-02-21,Basic,Yes,F0243,"Amazing shows, best streaming service!",Neutral,T0089,2024-06-18,34.0,Laptop,199.0
+205,Terrence Mcknight,35,F,mary43@example.org,2024-02-21,Basic,Yes,F0243,"Amazing shows, best streaming service!",Neutral,T0432,2024-10-18,14.0,Laptop,299.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0085,"Hardly any new movies, I cancelled.",Negative,T0091,2025-04-26,40.0,Tablet,399.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0085,"Hardly any new movies, I cancelled.",Negative,T0104,2024-11-17,4.0,Laptop,499.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0085,"Hardly any new movies, I cancelled.",Negative,T0489,2025-09-05,15.0,TV,499.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0296,"Hardly any new movies, I cancelled.",Positive,T0091,2025-04-26,40.0,Tablet,399.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0296,"Hardly any new movies, I cancelled.",Positive,T0104,2024-11-17,4.0,Laptop,499.0
+206,Diane Turner,54,F,ccombs@example.org,2024-06-06,Basic,No,F0296,"Hardly any new movies, I cancelled.",Positive,T0489,2025-09-05,15.0,TV,499.0
+207,Don Petersen,37,M,nbrown@example.net,2022-11-06,Premium,No,,,,,,,,
+208,Dalton Michael,38,F,ginamiller@example.com,2023-11-11,Standard,No,,,,T0208,2024-09-07,35.0,Mobile,299.0
+208,Dalton Michael,38,F,ginamiller@example.com,2023-11-11,Standard,No,,,,T0256,2023-10-02,39.0,Laptop,299.0
+209,Lee Anderson,35,F,shannonhansen@example.org,2023-04-06,Basic,Yes,F0058,"Decent experience, but can improve.",Positive,T0192,2025-05-07,21.0,Mobile,399.0
+209,Lee Anderson,35,F,shannonhansen@example.org,2023-04-06,Basic,Yes,F0058,"Decent experience, but can improve.",Positive,T0406,2024-12-26,17.0,Tablet,399.0
+209,Lee Anderson,35,F,shannonhansen@example.org,2023-04-06,Basic,Yes,F0062,"Great content, I love it!",Negative,T0192,2025-05-07,21.0,Mobile,399.0
+209,Lee Anderson,35,F,shannonhansen@example.org,2023-04-06,Basic,Yes,F0062,"Great content, I love it!",Negative,T0406,2024-12-26,17.0,Tablet,399.0
+210,Bradley Williams,36,M,erinhudson@example.org,2021-10-26,Standard,Yes,,,,T0466,2025-07-23,6.0,Tablet,199.0
+211,Adam Collins,49,F,melanie34@example.com,2024-06-07,Premium,No,F0262,"Great content, I love it!",Neutral,T0276,2024-12-28,25.0,Laptop,499.0
+211,Adam Collins,49,F,melanie34@example.com,2024-06-07,Premium,No,F0262,"Great content, I love it!",Neutral,T0402,2024-03-03,37.0,Laptop,299.0
+212,Kayla Stevens,57,F,mark72@example.net,2021-08-26,Standard,No,F0286,"Hardly any new movies, I cancelled.",Positive,T0008,2025-06-08,3.0,Mobile,399.0
+212,Kayla Stevens,57,F,mark72@example.net,2021-08-26,Standard,No,F0286,"Hardly any new movies, I cancelled.",Positive,T0267,2024-04-24,23.0,Mobile,499.0
+213,Cynthia Phillips,59,F,kevin88@example.net,2022-07-04,Basic,Yes,F0038,"Decent experience, but can improve.",Positive,,,,,
+214,Terry Boone,58,M,ojohnson@example.org,2023-01-25,Standard,Yes,,,,T0012,2025-05-26,18.0,Tablet,299.0
+214,Terry Boone,58,M,ojohnson@example.org,2023-01-25,Standard,Yes,,,,T0464,2025-07-07,38.0,Tablet,299.0
+215,Miguel Lopez,55,F,greenmatthew@example.org,2025-01-29,Premium,Yes,F0275,Good variety but app is slow.,Neutral,,,,,
+216,Tracy Nunez,64,M,lisa41@example.org,2024-01-23,Standard,No,F0051,"Amazing shows, best streaming service!",Positive,T0291,2025-08-05,32.0,TV,399.0
+216,Tracy Nunez,64,M,lisa41@example.org,2024-01-23,Standard,No,F0266,"Hardly any new movies, I cancelled.",Neutral,T0291,2025-08-05,32.0,TV,399.0
+217,Nancy Beard,60,M,mitchell14@example.net,2022-05-29,Premium,No,F0098,"Amazing shows, best streaming service!",Negative,,,,,
+217,Nancy Beard,60,M,mitchell14@example.net,2022-05-29,Premium,No,F0191,Good variety but app is slow.,Positive,,,,,
+217,Nancy Beard,60,M,mitchell14@example.net,2022-05-29,Premium,No,F0261,Good variety but app is slow.,Neutral,,,,,
+218,Heidi Parks,46,M,harriskimberly@example.net,2025-04-29,Standard,Yes,F0291,"Decent experience, but can improve.",Negative,T0148,2024-06-29,35.0,TV,299.0
+219,Alex Mcclure,59,F,raymond52@example.org,2024-11-29,Premium,No,,,,T0042,2025-07-17,14.0,TV,299.0
+219,Alex Mcclure,59,F,raymond52@example.org,2024-11-29,Premium,No,,,,T0074,2024-04-09,11.0,Mobile,399.0
+219,Alex Mcclure,59,F,raymond52@example.org,2024-11-29,Premium,No,,,,T0399,2025-07-09,37.0,Tablet,199.0
+220,Renee Cardenas,58,F,nathanburton@example.net,2020-10-31,Basic,Yes,F0100,Too expensive for what it offers.,Positive,T0332,2024-08-09,33.0,Laptop,499.0
+220,Renee Cardenas,58,F,nathanburton@example.net,2020-10-31,Basic,Yes,F0210,Too expensive for what it offers.,Positive,T0332,2024-08-09,33.0,Laptop,499.0
+220,Renee Cardenas,58,F,nathanburton@example.net,2020-10-31,Basic,Yes,F0267,"Hardly any new movies, I cancelled.",Neutral,T0332,2024-08-09,33.0,Laptop,499.0
+221,Brittany Gomez,44,M,kyle06@example.net,2024-06-30,Premium,No,F0139,Good variety but app is slow.,Negative,T0107,2024-11-22,1.0,Laptop,199.0
+221,Brittany Gomez,44,M,kyle06@example.net,2024-06-30,Premium,No,F0139,Good variety but app is slow.,Negative,T0149,2024-06-08,11.0,Tablet,199.0
+221,Brittany Gomez,44,M,kyle06@example.net,2024-06-30,Premium,No,F0139,Good variety but app is slow.,Negative,T0280,2024-05-10,39.0,Mobile,299.0
+222,Veronica Robinson,18,F,tonyarodriguez@example.org,2020-09-09,Basic,No,F0173,"Great content, I love it!",Neutral,T0189,2024-09-05,32.0,TV,199.0
+223,Anthony Aguirre,42,M,cohenlouis@example.com,2024-03-02,Basic,Yes,F0135,"Decent experience, but can improve.",Negative,T0210,2023-12-30,5.0,Laptop,199.0
+223,Anthony Aguirre,42,M,cohenlouis@example.com,2024-03-02,Basic,Yes,F0135,"Decent experience, but can improve.",Negative,T0223,2024-02-25,31.0,TV,199.0
+223,Anthony Aguirre,42,M,cohenlouis@example.com,2024-03-02,Basic,Yes,F0135,"Decent experience, but can improve.",Negative,T0250,2023-12-23,5.0,Tablet,399.0
+224,Shelly Castaneda,52,M,vmercado@example.com,2021-10-25,Standard,Yes,F0119,"Amazing shows, best streaming service!",Positive,T0004,2024-02-01,12.0,Laptop,399.0
+224,Shelly Castaneda,52,M,vmercado@example.com,2021-10-25,Standard,Yes,F0119,"Amazing shows, best streaming service!",Positive,T0284,2023-10-20,7.0,Laptop,199.0
+225,Dustin Williamson,22,F,anthonyhart@example.org,2022-05-09,Basic,No,F0289,Too expensive for what it offers.,Negative,,,,,
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0022,2024-08-12,25.0,Laptop,199.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0043,2024-07-14,35.0,Laptop,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0193,2024-05-16,32.0,TV,199.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0350,2024-12-05,12.0,Mobile,499.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0361,2024-02-29,37.0,TV,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0394,2025-07-09,0.0,Mobile,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0117,"Amazing shows, best streaming service!",Negative,T0472,2024-05-10,23.0,Mobile,299.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0022,2024-08-12,25.0,Laptop,199.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0043,2024-07-14,35.0,Laptop,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0193,2024-05-16,32.0,TV,199.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0350,2024-12-05,12.0,Mobile,499.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0361,2024-02-29,37.0,TV,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0394,2025-07-09,0.0,Mobile,399.0
+226,Crystal Miller,49,F,ginanicholson@example.com,2020-12-23,Basic,Yes,F0245,"Decent experience, but can improve.",Neutral,T0472,2024-05-10,23.0,Mobile,299.0
+227,Craig Cooper,47,M,kevin92@example.net,2023-07-02,Standard,No,F0009,"Great content, I love it!",Neutral,,,,,
+227,Craig Cooper,47,M,kevin92@example.net,2023-07-02,Standard,No,F0114,Too expensive for what it offers.,Positive,,,,,
+228,Tasha Yang,62,F,senglish@example.org,2021-05-07,Standard,Yes,,,,,,,,
+229,Antonio Mendoza,27,M,alyssamaxwell@example.com,2021-10-31,Premium,Yes,F0019,Too expensive for what it offers.,Neutral,T0061,2024-06-18,11.0,Tablet,399.0
+229,Antonio Mendoza,27,M,alyssamaxwell@example.com,2021-10-31,Premium,Yes,F0019,Too expensive for what it offers.,Neutral,T0195,2024-01-26,40.0,TV,499.0
+229,Antonio Mendoza,27,M,alyssamaxwell@example.com,2021-10-31,Premium,Yes,F0019,Too expensive for what it offers.,Neutral,T0275,2024-10-26,36.0,Tablet,499.0
+230,Trevor Smith,63,M,brandon37@example.com,2020-12-29,Premium,Yes,F0237,"Decent experience, but can improve.",Neutral,T0216,2025-07-09,37.0,Tablet,399.0
+230,Trevor Smith,63,M,brandon37@example.com,2020-12-29,Premium,Yes,F0237,"Decent experience, but can improve.",Neutral,T0264,2025-07-15,11.0,Tablet,499.0
+231,David Miller,20,F,velazquezbrenda@example.net,2020-12-10,Basic,No,,,,T0271,2025-07-09,19.0,TV,199.0
+232,Gina Marshall,57,M,wgomez@example.com,2023-12-17,Standard,Yes,F0116,"Hardly any new movies, I cancelled.",Positive,T0458,2024-02-15,39.0,Tablet,199.0
+233,Shawn Torres,32,F,longkevin@example.org,2025-03-31,Basic,No,,,,,,,,
+234,Kimberly Matthews,55,F,lmiller@example.org,2024-11-04,Premium,Yes,F0118,"Decent experience, but can improve.",Neutral,,,,,
+235,Jack Henderson,63,F,lisa88@example.net,2025-07-08,Standard,Yes,,,,,,,,
+236,Anthony Prince,19,F,amber48@example.net,2024-09-05,Premium,Yes,F0274,"Amazing shows, best streaming service!",Negative,T0159,2023-09-15,14.0,Mobile,299.0
+236,Anthony Prince,19,F,amber48@example.net,2024-09-05,Premium,Yes,F0274,"Amazing shows, best streaming service!",Negative,T0288,2024-12-28,26.0,Mobile,299.0
+236,Anthony Prince,19,F,amber48@example.net,2024-09-05,Premium,Yes,F0274,"Amazing shows, best streaming service!",Negative,T0461,2025-07-02,1.0,Mobile,199.0
+236,Anthony Prince,19,F,amber48@example.net,2024-09-05,Premium,Yes,F0274,"Amazing shows, best streaming service!",Negative,T0463,2024-09-01,19.0,Laptop,199.0
+237,Benjamin Hull,58,F,suzanne19@example.org,2024-01-27,Premium,No,,,,T0003,2025-07-17,21.0,Mobile,399.0
+237,Benjamin Hull,58,F,suzanne19@example.org,2024-01-27,Premium,No,,,,T0190,2023-10-29,32.0,Tablet,299.0
+237,Benjamin Hull,58,F,suzanne19@example.org,2024-01-27,Premium,No,,,,T0220,2024-05-26,28.0,TV,199.0
+237,Benjamin Hull,58,F,suzanne19@example.org,2024-01-27,Premium,No,,,,T0359,2023-10-06,19.0,Mobile,199.0
+238,Doris Adams,53,F,aanthony@example.net,2023-02-10,Standard,Yes,,,,T0211,2024-11-27,33.0,Tablet,399.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0168,"Amazing shows, best streaming service!",Neutral,T0134,2024-02-03,23.0,Tablet,399.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0168,"Amazing shows, best streaming service!",Neutral,T0320,2025-06-03,16.0,TV,299.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0216,"Decent experience, but can improve.",Negative,T0134,2024-02-03,23.0,Tablet,399.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0216,"Decent experience, but can improve.",Negative,T0320,2025-06-03,16.0,TV,299.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0242,"Great content, I love it!",Negative,T0134,2024-02-03,23.0,Tablet,399.0
+239,Roy Chandler,48,F,petersonbobby@example.net,2022-10-30,Premium,No,F0242,"Great content, I love it!",Negative,T0320,2025-06-03,16.0,TV,299.0
+240,Tyler Booth,44,F,edwardjones@example.com,2023-06-21,Standard,No,F0040,Good variety but app is slow.,Negative,T0194,2023-10-09,39.0,Mobile,299.0
+241,Amy Page,25,F,lclarke@example.net,2024-09-22,Premium,Yes,F0056,Good variety but app is slow.,Positive,T0308,2023-10-01,15.0,TV,399.0
+242,Richard Jones,35,F,foxkristen@example.com,2022-01-07,Standard,Yes,F0081,"Amazing shows, best streaming service!",Negative,,,,,
+242,Richard Jones,35,F,foxkristen@example.com,2022-01-07,Standard,Yes,F0091,Good variety but app is slow.,Positive,,,,,
+242,Richard Jones,35,F,foxkristen@example.com,2022-01-07,Standard,Yes,F0112,"Great content, I love it!",Neutral,,,,,
+242,Richard Jones,35,F,foxkristen@example.com,2022-01-07,Standard,Yes,F0160,Good variety but app is slow.,Neutral,,,,,
+243,Lauren Wells,46,M,gprice@example.net,2021-11-12,Premium,No,F0041,Too expensive for what it offers.,Positive,T0006,2024-05-22,16.0,Laptop,399.0
+244,Thomas Reyes,61,M,johnsongregory@example.org,2021-10-13,Premium,Yes,,,,T0252,2025-07-02,38.0,Tablet,399.0
+244,Thomas Reyes,61,M,johnsongregory@example.org,2021-10-13,Premium,Yes,,,,T0436,2023-11-02,22.0,Mobile,399.0
+245,Carla Young,57,M,steeleleslie@example.com,2024-02-20,Standard,No,F0026,Good variety but app is slow.,Neutral,T0248,2024-01-23,15.0,Mobile,299.0
+245,Carla Young,57,M,steeleleslie@example.com,2024-02-20,Standard,No,F0026,Good variety but app is slow.,Neutral,T0362,2024-12-17,18.0,Laptop,399.0
+246,Jocelyn Allen,45,F,ulamb@example.com,2020-10-27,Basic,Yes,,,,,,,,
+247,Gregory Gomez,25,F,robert34@example.net,2023-01-10,Standard,No,F0020,"Decent experience, but can improve.",Neutral,T0290,2025-04-02,19.0,Tablet,399.0
+247,Gregory Gomez,25,F,robert34@example.net,2023-01-10,Standard,No,F0020,"Decent experience, but can improve.",Neutral,T0309,2023-12-19,37.0,Mobile,199.0
+248,Amanda Brown,56,M,rodriguezjohn@example.net,2024-01-11,Standard,No,F0259,"Hardly any new movies, I cancelled.",Negative,T0036,2024-01-14,24.0,Mobile,499.0
+248,Amanda Brown,56,M,rodriguezjohn@example.net,2024-01-11,Standard,No,F0259,"Hardly any new movies, I cancelled.",Negative,T0041,2025-01-04,19.0,Mobile,299.0
+248,Amanda Brown,56,M,rodriguezjohn@example.net,2024-01-11,Standard,No,F0259,"Hardly any new movies, I cancelled.",Negative,T0196,2025-06-28,32.0,Tablet,299.0
+248,Amanda Brown,56,M,rodriguezjohn@example.net,2024-01-11,Standard,No,F0259,"Hardly any new movies, I cancelled.",Negative,T0279,2025-02-21,15.0,TV,199.0
+249,Tina Davidson,18,M,yadams@example.org,2024-10-04,Premium,No,,,,T0098,2025-05-11,0.0,Mobile,299.0
+249,Tina Davidson,18,M,yadams@example.org,2024-10-04,Premium,No,,,,T0142,2024-10-09,34.0,TV,499.0
+249,Tina Davidson,18,M,yadams@example.org,2024-10-04,Premium,No,,,,T0243,2024-12-09,1.0,Mobile,499.0
+249,Tina Davidson,18,M,yadams@example.org,2024-10-04,Premium,No,,,,T0253,2025-02-04,3.0,Mobile,499.0
+250,Timothy Huber,36,M,cynthiahaley@example.com,2023-04-13,Basic,Yes,F0246,"Amazing shows, best streaming service!",Negative,,,,,
+251,Benjamin Holmes,53,M,ronaldmarshall@example.org,2025-08-02,Basic,No,F0198,"Hardly any new movies, I cancelled.",Positive,,,,,
+252,Vanessa Thompson,24,M,samantha02@example.org,2024-11-30,Standard,Yes,F0282,Too expensive for what it offers.,Neutral,T0109,2025-06-15,38.0,Mobile,199.0
+252,Vanessa Thompson,24,M,samantha02@example.org,2024-11-30,Standard,Yes,F0282,Too expensive for what it offers.,Neutral,T0125,2024-04-21,23.0,Tablet,399.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0063,Good variety but app is slow.,Positive,T0434,2024-05-09,25.0,Mobile,199.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0063,Good variety but app is slow.,Positive,T0484,2025-07-13,16.0,Mobile,499.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0063,Good variety but app is slow.,Positive,T0491,2024-06-15,8.0,Tablet,399.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0071,"Amazing shows, best streaming service!",Negative,T0434,2024-05-09,25.0,Mobile,199.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0071,"Amazing shows, best streaming service!",Negative,T0484,2025-07-13,16.0,Mobile,499.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0071,"Amazing shows, best streaming service!",Negative,T0491,2024-06-15,8.0,Tablet,399.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0083,"Amazing shows, best streaming service!",Positive,T0434,2024-05-09,25.0,Mobile,199.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0083,"Amazing shows, best streaming service!",Positive,T0484,2025-07-13,16.0,Mobile,499.0
+253,John Rangel,27,F,keithchristopher@example.org,2025-06-29,Standard,No,F0083,"Amazing shows, best streaming service!",Positive,T0491,2024-06-15,8.0,Tablet,399.0
+254,Jack Washington,59,M,mcfarlandkimberly@example.org,2023-11-06,Premium,Yes,F0025,"Amazing shows, best streaming service!",Negative,T0032,2024-03-14,20.0,Laptop,299.0
+254,Jack Washington,59,M,mcfarlandkimberly@example.org,2023-11-06,Premium,Yes,F0036,"Amazing shows, best streaming service!",Positive,T0032,2024-03-14,20.0,Laptop,299.0
+254,Jack Washington,59,M,mcfarlandkimberly@example.org,2023-11-06,Premium,Yes,F0258,"Decent experience, but can improve.",Neutral,T0032,2024-03-14,20.0,Laptop,299.0
+255,Lisa Luna,45,F,gbauer@example.org,2020-11-12,Premium,Yes,F0172,"Hardly any new movies, I cancelled.",Negative,T0230,2025-03-30,7.0,Laptop,299.0
+255,Lisa Luna,45,F,gbauer@example.org,2020-11-12,Premium,Yes,F0172,"Hardly any new movies, I cancelled.",Negative,T0460,2024-09-29,14.0,Tablet,199.0
+255,Lisa Luna,45,F,gbauer@example.org,2020-11-12,Premium,Yes,F0205,"Amazing shows, best streaming service!",Neutral,T0230,2025-03-30,7.0,Laptop,299.0
+255,Lisa Luna,45,F,gbauer@example.org,2020-11-12,Premium,Yes,F0205,"Amazing shows, best streaming service!",Neutral,T0460,2024-09-29,14.0,Tablet,199.0
+256,Wesley Marquez,47,M,rhonda44@example.com,2025-03-25,Premium,Yes,,,,,,,,
+257,Angela Arnold DDS,35,F,tgarcia@example.net,2025-01-30,Basic,No,F0024,Too expensive for what it offers.,Positive,T0088,2025-08-20,32.0,TV,299.0
+257,Angela Arnold DDS,35,F,tgarcia@example.net,2025-01-30,Basic,No,F0024,Too expensive for what it offers.,Positive,T0112,2024-01-07,25.0,Tablet,399.0
+257,Angela Arnold DDS,35,F,tgarcia@example.net,2025-01-30,Basic,No,F0024,Too expensive for what it offers.,Positive,T0303,2024-12-07,25.0,TV,399.0
+258,Jesus Davila,59,F,bflores@example.com,2022-02-27,Premium,Yes,,,,T0020,2025-03-26,8.0,TV,399.0
+258,Jesus Davila,59,F,bflores@example.com,2022-02-27,Premium,Yes,,,,T0421,2025-08-23,35.0,Mobile,399.0
+259,Alicia Young MD,53,M,ashleygeorge@example.net,2020-09-18,Basic,No,,,,T0297,2024-04-30,20.0,Tablet,299.0
+259,Alicia Young MD,53,M,ashleygeorge@example.net,2020-09-18,Basic,No,,,,T0475,2023-11-19,16.0,Mobile,399.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0195,"Great content, I love it!",Negative,T0262,2024-10-30,40.0,Mobile,299.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0195,"Great content, I love it!",Negative,T0371,2025-04-07,7.0,Laptop,399.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0264,"Hardly any new movies, I cancelled.",Neutral,T0262,2024-10-30,40.0,Mobile,299.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0264,"Hardly any new movies, I cancelled.",Neutral,T0371,2025-04-07,7.0,Laptop,399.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0287,"Hardly any new movies, I cancelled.",Positive,T0262,2024-10-30,40.0,Mobile,299.0
+260,Grace Glover,63,M,lcardenas@example.com,2024-02-22,Standard,Yes,F0287,"Hardly any new movies, I cancelled.",Positive,T0371,2025-04-07,7.0,Laptop,399.0
+261,James Gibson,23,M,seth34@example.com,2022-12-19,Standard,Yes,F0065,"Amazing shows, best streaming service!",Neutral,T0075,2024-04-26,13.0,TV,199.0
+261,James Gibson,23,M,seth34@example.com,2022-12-19,Standard,Yes,F0065,"Amazing shows, best streaming service!",Neutral,T0206,2024-05-25,19.0,Laptop,399.0
+261,James Gibson,23,M,seth34@example.com,2022-12-19,Standard,Yes,F0065,"Amazing shows, best streaming service!",Neutral,T0301,2024-11-04,9.0,Mobile,399.0
+261,James Gibson,23,M,seth34@example.com,2022-12-19,Standard,Yes,F0065,"Amazing shows, best streaming service!",Neutral,T0316,2025-03-11,16.0,Tablet,499.0
+262,Juan Williams,54,F,william18@example.net,2023-03-22,Standard,Yes,F0060,Good variety but app is slow.,Positive,T0265,2023-09-12,34.0,Tablet,499.0
+262,Juan Williams,54,F,william18@example.net,2023-03-22,Standard,Yes,F0060,Good variety but app is slow.,Positive,T0330,2023-11-29,32.0,Laptop,199.0
+262,Juan Williams,54,F,william18@example.net,2023-03-22,Standard,Yes,F0060,Good variety but app is slow.,Positive,T0369,2023-12-12,4.0,Tablet,199.0
+263,Casey Wilkerson,35,F,danielle59@example.net,2025-02-15,Basic,Yes,F0006,"Hardly any new movies, I cancelled.",Negative,,,,,
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0068,"Hardly any new movies, I cancelled.",Neutral,T0011,2024-06-16,5.0,Laptop,499.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0068,"Hardly any new movies, I cancelled.",Neutral,T0105,2025-01-27,7.0,Tablet,199.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0068,"Hardly any new movies, I cancelled.",Neutral,T0334,2024-08-26,37.0,Tablet,399.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0068,"Hardly any new movies, I cancelled.",Neutral,T0411,2024-07-25,13.0,TV,499.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0099,"Decent experience, but can improve.",Positive,T0011,2024-06-16,5.0,Laptop,499.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0099,"Decent experience, but can improve.",Positive,T0105,2025-01-27,7.0,Tablet,199.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0099,"Decent experience, but can improve.",Positive,T0334,2024-08-26,37.0,Tablet,399.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0099,"Decent experience, but can improve.",Positive,T0411,2024-07-25,13.0,TV,499.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0201,"Hardly any new movies, I cancelled.",Neutral,T0011,2024-06-16,5.0,Laptop,499.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0201,"Hardly any new movies, I cancelled.",Neutral,T0105,2025-01-27,7.0,Tablet,199.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0201,"Hardly any new movies, I cancelled.",Neutral,T0334,2024-08-26,37.0,Tablet,399.0
+264,Christopher Carlson,59,M,edwardsjennifer@example.com,2020-11-25,Premium,Yes,F0201,"Hardly any new movies, I cancelled.",Neutral,T0411,2024-07-25,13.0,TV,499.0
+265,Stephen Knapp,27,M,kjoyce@example.com,2021-03-02,Basic,Yes,F0108,Good variety but app is slow.,Negative,T0085,2025-04-27,30.0,Laptop,499.0
+265,Stephen Knapp,27,M,kjoyce@example.com,2021-03-02,Basic,Yes,F0108,Good variety but app is slow.,Negative,T0327,2025-05-01,35.0,Mobile,499.0
+266,Jeremy Rich,52,F,wadedebra@example.org,2022-11-20,Basic,No,F0045,"Great content, I love it!",Neutral,T0027,2024-08-24,1.0,TV,399.0
+266,Jeremy Rich,52,F,wadedebra@example.org,2022-11-20,Basic,No,F0045,"Great content, I love it!",Neutral,T0123,2025-08-22,18.0,Mobile,399.0
+266,Jeremy Rich,52,F,wadedebra@example.org,2022-11-20,Basic,No,F0045,"Great content, I love it!",Neutral,T0209,2025-07-07,1.0,TV,499.0
+267,Max Cortez,35,F,osborneemily@example.org,2021-07-14,Standard,Yes,,,,T0405,2024-09-20,30.0,Laptop,199.0
+267,Max Cortez,35,F,osborneemily@example.org,2021-07-14,Standard,Yes,,,,T0435,2023-09-08,25.0,Mobile,399.0
+268,David Gutierrez,21,F,brandon23@example.org,2023-07-13,Standard,No,,,,T0212,2025-08-05,22.0,Mobile,199.0
+269,Shannon Perkins,43,F,danielcaldwell@example.org,2020-10-03,Basic,No,,,,T0337,2024-07-18,16.0,Laptop,399.0
+270,Rachel Arnold,18,M,mguzman@example.com,2024-05-03,Basic,No,F0090,"Amazing shows, best streaming service!",Positive,,,,,
+271,Matthew Martinez,47,F,kellydaniel@example.com,2020-10-27,Standard,No,F0151,"Decent experience, but can improve.",Negative,T0115,2024-11-20,7.0,Laptop,299.0
+272,Natalie Soto,49,F,jacobperez@example.org,2022-03-06,Basic,Yes,F0012,"Amazing shows, best streaming service!",Neutral,T0026,2025-07-25,20.0,Laptop,299.0
+272,Natalie Soto,49,F,jacobperez@example.org,2022-03-06,Basic,Yes,F0012,"Amazing shows, best streaming service!",Neutral,T0030,2023-10-03,27.0,Tablet,199.0
+272,Natalie Soto,49,F,jacobperez@example.org,2022-03-06,Basic,Yes,F0012,"Amazing shows, best streaming service!",Neutral,T0119,2025-05-10,31.0,Mobile,199.0
+272,Natalie Soto,49,F,jacobperez@example.org,2022-03-06,Basic,Yes,F0012,"Amazing shows, best streaming service!",Neutral,T0145,2024-06-06,7.0,Laptop,399.0
+272,Natalie Soto,49,F,jacobperez@example.org,2022-03-06,Basic,Yes,F0012,"Amazing shows, best streaming service!",Neutral,T0218,2024-03-07,27.0,Tablet,499.0
+273,Ryan Mccormick,39,F,boonechristopher@example.org,2023-11-11,Standard,No,F0010,"Hardly any new movies, I cancelled.",Neutral,,,,,
+273,Ryan Mccormick,39,F,boonechristopher@example.org,2023-11-11,Standard,No,F0110,"Amazing shows, best streaming service!",Neutral,,,,,
+273,Ryan Mccormick,39,F,boonechristopher@example.org,2023-11-11,Standard,No,F0278,Good variety but app is slow.,Neutral,,,,,
+274,Christopher Decker,58,M,pdecker@example.com,2023-10-06,Basic,Yes,F0146,"Hardly any new movies, I cancelled.",Positive,,,,,
+275,Karen Saunders,32,M,meghan74@example.com,2024-11-03,Standard,Yes,,,,T0286,2024-11-19,23.0,Mobile,199.0
+276,Mrs. Emily Russell,43,M,marthawalker@example.net,2025-01-31,Standard,No,F0256,"Amazing shows, best streaming service!",Negative,T0416,2024-11-15,31.0,Mobile,399.0
+277,Denise Stafford,21,M,brookssusan@example.org,2021-09-02,Standard,No,F0066,Good variety but app is slow.,Neutral,T0062,2025-05-08,31.0,Tablet,199.0
+277,Denise Stafford,21,M,brookssusan@example.org,2021-09-02,Standard,No,F0066,Good variety but app is slow.,Neutral,T0496,2023-10-02,9.0,Tablet,299.0
+278,Angela Mason,59,M,brittanydiaz@example.org,2020-11-07,Premium,No,F0189,"Decent experience, but can improve.",Positive,T0401,2025-02-17,30.0,Laptop,499.0
+279,Kimberly Gonzalez,54,M,kemplisa@example.net,2021-03-22,Premium,Yes,F0086,"Decent experience, but can improve.",Positive,T0235,2024-12-27,12.0,TV,299.0
+279,Kimberly Gonzalez,54,M,kemplisa@example.net,2021-03-22,Premium,Yes,F0086,"Decent experience, but can improve.",Positive,T0282,2024-10-22,24.0,Mobile,399.0
+279,Kimberly Gonzalez,54,M,kemplisa@example.net,2021-03-22,Premium,Yes,F0194,"Decent experience, but can improve.",Negative,T0235,2024-12-27,12.0,TV,299.0
+279,Kimberly Gonzalez,54,M,kemplisa@example.net,2021-03-22,Premium,Yes,F0194,"Decent experience, but can improve.",Negative,T0282,2024-10-22,24.0,Mobile,399.0
+280,Luis Gonzalez,47,F,tiffanyspears@example.org,2023-07-23,Premium,No,F0027,Too expensive for what it offers.,Negative,T0239,2025-07-29,34.0,TV,199.0
+280,Luis Gonzalez,47,F,tiffanyspears@example.org,2023-07-23,Premium,No,F0285,"Hardly any new movies, I cancelled.",Positive,T0239,2025-07-29,34.0,TV,199.0
+281,Michael Hart,28,F,travisrogers@example.org,2023-08-28,Premium,No,F0152,"Decent experience, but can improve.",Neutral,T0422,2024-07-14,4.0,TV,199.0
+282,Matthew Ward,49,F,michellesalas@example.net,2023-09-28,Basic,Yes,F0293,"Hardly any new movies, I cancelled.",Positive,T0310,2025-03-02,11.0,TV,399.0
+283,Christopher Stanley,32,F,edwardsrandall@example.com,2023-08-09,Standard,No,F0240,"Great content, I love it!",Neutral,T0092,2025-06-29,31.0,Tablet,399.0
+283,Christopher Stanley,32,F,edwardsrandall@example.com,2023-08-09,Standard,No,F0240,"Great content, I love it!",Neutral,T0138,2023-10-24,2.0,TV,199.0
+283,Christopher Stanley,32,F,edwardsrandall@example.com,2023-08-09,Standard,No,F0240,"Great content, I love it!",Neutral,T0431,2024-08-01,5.0,Laptop,199.0
+284,Natalie Welch,45,F,jensenrobert@example.net,2023-06-17,Standard,No,F0075,"Decent experience, but can improve.",Positive,,,,,
+285,Kaitlyn Moon,57,F,msmith@example.net,2020-10-08,Premium,Yes,F0138,Good variety but app is slow.,Positive,T0016,2024-09-30,11.0,Laptop,499.0
+285,Kaitlyn Moon,57,F,msmith@example.net,2020-10-08,Premium,Yes,F0138,Good variety but app is slow.,Positive,T0141,2023-12-11,11.0,Laptop,399.0
+285,Kaitlyn Moon,57,F,msmith@example.net,2020-10-08,Premium,Yes,F0138,Good variety but app is slow.,Positive,T0396,2024-10-08,4.0,Tablet,199.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0209,"Hardly any new movies, I cancelled.",Negative,T0117,2023-12-09,36.0,Mobile,399.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0209,"Hardly any new movies, I cancelled.",Negative,T0343,2024-04-10,24.0,TV,199.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0271,"Great content, I love it!",Positive,T0117,2023-12-09,36.0,Mobile,399.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0271,"Great content, I love it!",Positive,T0343,2024-04-10,24.0,TV,199.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0280,"Great content, I love it!",Negative,T0117,2023-12-09,36.0,Mobile,399.0
+286,Timothy Christian,58,M,erichines@example.com,2025-01-02,Premium,No,F0280,"Great content, I love it!",Negative,T0343,2024-04-10,24.0,TV,199.0
+287,Charles Kim,20,F,timothy75@example.org,2023-04-11,Premium,No,F0276,"Hardly any new movies, I cancelled.",Positive,T0058,2024-01-15,31.0,TV,199.0
+288,Yolanda Kirby,28,F,lorraine56@example.net,2021-09-28,Basic,Yes,,,,,,,,
+289,Steven Shaw,62,F,omcgrath@example.org,2025-04-24,Standard,Yes,F0148,"Hardly any new movies, I cancelled.",Negative,,,,,
+289,Steven Shaw,62,F,omcgrath@example.org,2025-04-24,Standard,Yes,F0169,Good variety but app is slow.,Neutral,,,,,
+289,Steven Shaw,62,F,omcgrath@example.org,2025-04-24,Standard,Yes,F0190,"Decent experience, but can improve.",Neutral,,,,,
+290,Jennifer Fletcher,36,F,jamesespinoza@example.com,2025-07-07,Standard,Yes,F0035,"Amazing shows, best streaming service!",Positive,T0147,2024-10-28,1.0,TV,499.0
+290,Jennifer Fletcher,36,F,jamesespinoza@example.com,2025-07-07,Standard,Yes,F0035,"Amazing shows, best streaming service!",Positive,T0285,2024-03-14,16.0,TV,199.0
+290,Jennifer Fletcher,36,F,jamesespinoza@example.com,2025-07-07,Standard,Yes,F0141,Too expensive for what it offers.,Positive,T0147,2024-10-28,1.0,TV,499.0
+290,Jennifer Fletcher,36,F,jamesespinoza@example.com,2025-07-07,Standard,Yes,F0141,Too expensive for what it offers.,Positive,T0285,2024-03-14,16.0,TV,199.0
+291,Maxwell Freeman,46,F,biancawilliams@example.net,2023-09-03,Standard,No,F0123,Good variety but app is slow.,Neutral,T0077,2024-11-25,29.0,TV,399.0
+291,Maxwell Freeman,46,F,biancawilliams@example.net,2023-09-03,Standard,No,F0123,Good variety but app is slow.,Neutral,T0345,2025-05-28,8.0,TV,399.0
+292,James Stevens,49,F,thompsontanya@example.com,2023-01-12,Premium,Yes,F0052,"Hardly any new movies, I cancelled.",Positive,,,,,
+293,Colleen Jefferson,58,M,marvingonzalez@example.net,2023-05-04,Standard,Yes,F0153,"Great content, I love it!",Negative,T0080,2024-07-24,17.0,Mobile,199.0
+294,Sandra Zimmerman,30,M,jonescolleen@example.net,2022-05-08,Premium,No,F0253,"Hardly any new movies, I cancelled.",Negative,T0064,2024-03-19,3.0,Laptop,199.0
+294,Sandra Zimmerman,30,M,jonescolleen@example.net,2022-05-08,Premium,No,F0253,"Hardly any new movies, I cancelled.",Negative,T0178,2024-08-09,32.0,Tablet,499.0
+295,Mary Garcia,32,M,zlopez@example.com,2025-04-13,Basic,Yes,F0196,"Decent experience, but can improve.",Neutral,T0120,2024-03-17,5.0,Mobile,399.0
+295,Mary Garcia,32,M,zlopez@example.com,2025-04-13,Basic,Yes,F0196,"Decent experience, but can improve.",Neutral,T0127,2025-08-21,12.0,TV,399.0
+295,Mary Garcia,32,M,zlopez@example.com,2025-04-13,Basic,Yes,F0196,"Decent experience, but can improve.",Neutral,T0417,2024-08-17,25.0,Laptop,499.0
+296,Krista Sanchez,58,M,dunncourtney@example.com,2022-07-04,Premium,No,,,,T0473,2024-06-01,28.0,TV,199.0
+297,Norman Lamb,50,M,vanessakidd@example.com,2024-01-02,Standard,No,,,,T0302,2024-03-23,40.0,Mobile,399.0
+298,Rebecca Mitchell,43,F,castrojason@example.org,2025-08-30,Standard,No,F0034,"Decent experience, but can improve.",Negative,T0060,2025-01-10,14.0,Laptop,299.0
+298,Rebecca Mitchell,43,F,castrojason@example.org,2025-08-30,Standard,No,F0034,"Decent experience, but can improve.",Negative,T0476,2024-06-26,8.0,TV,199.0
+299,Brittany Jenkins,21,M,bspencer@example.com,2022-03-12,Premium,No,F0227,Too expensive for what it offers.,Positive,,,,,
+300,William Rogers,21,M,michaelcontreras@example.net,2025-03-23,Premium,No,F0078,"Amazing shows, best streaming service!",Negative,T0465,2024-07-26,31.0,Mobile,499.0

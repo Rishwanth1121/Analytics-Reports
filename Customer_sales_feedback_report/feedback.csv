@@ -1,0 +1,301 @@
+FeedbackID,CustomerID,FeedbackText,Sentiment
+F0001,154,"Amazing shows, best streaming service!",Positive
+F0002,110,"Great content, I love it!",Positive
+F0003,133,"Amazing shows, best streaming service!",Negative
+F0004,5,Too expensive for what it offers.,Negative
+F0005,56,"Great content, I love it!",Negative
+F0006,263,"Hardly any new movies, I cancelled.",Negative
+F0007,20,"Great content, I love it!",Positive
+F0008,133,Too expensive for what it offers.,Neutral
+F0009,227,"Great content, I love it!",Neutral
+F0010,273,"Hardly any new movies, I cancelled.",Neutral
+F0011,106,Too expensive for what it offers.,Positive
+F0012,272,"Amazing shows, best streaming service!",Neutral
+F0013,84,"Hardly any new movies, I cancelled.",Positive
+F0014,118,Good variety but app is slow.,Neutral
+F0015,123,"Decent experience, but can improve.",Neutral
+F0016,122,"Hardly any new movies, I cancelled.",Negative
+F0017,150,"Amazing shows, best streaming service!",Negative
+F0018,68,Too expensive for what it offers.,Negative
+F0019,229,Too expensive for what it offers.,Neutral
+F0020,247,"Decent experience, but can improve.",Neutral
+F0021,48,"Amazing shows, best streaming service!",Neutral
+F0022,140,"Decent experience, but can improve.",Positive
+F0023,139,"Great content, I love it!",Negative
+F0024,257,Too expensive for what it offers.,Positive
+F0025,254,"Amazing shows, best streaming service!",Negative
+F0026,245,Good variety but app is slow.,Neutral
+F0027,280,Too expensive for what it offers.,Negative
+F0028,97,Too expensive for what it offers.,Neutral
+F0029,8,"Hardly any new movies, I cancelled.",Negative
+F0030,149,Too expensive for what it offers.,Positive
+F0031,162,"Decent experience, but can improve.",Neutral
+F0032,61,"Amazing shows, best streaming service!",Neutral
+F0033,106,"Decent experience, but can improve.",Negative
+F0034,298,"Decent experience, but can improve.",Negative
+F0035,290,"Amazing shows, best streaming service!",Positive
+F0036,254,"Amazing shows, best streaming service!",Positive
+F0037,99,Too expensive for what it offers.,Positive
+F0038,213,"Decent experience, but can improve.",Positive
+F0039,50,"Hardly any new movies, I cancelled.",Positive
+F0040,240,Good variety but app is slow.,Negative
+F0041,243,Too expensive for what it offers.,Positive
+F0042,66,Too expensive for what it offers.,Neutral
+F0043,72,"Hardly any new movies, I cancelled.",Negative
+F0044,170,Good variety but app is slow.,Positive
+F0045,266,"Great content, I love it!",Neutral
+F0046,178,"Great content, I love it!",Positive
+F0047,198,"Decent experience, but can improve.",Negative
+F0048,62,"Great content, I love it!",Negative
+F0049,98,Good variety but app is slow.,Negative
+F0050,158,Too expensive for what it offers.,Positive
+F0051,216,"Amazing shows, best streaming service!",Positive
+F0052,292,"Hardly any new movies, I cancelled.",Positive
+F0053,34,Too expensive for what it offers.,Negative
+F0054,85,"Amazing shows, best streaming service!",Neutral
+F0055,96,"Hardly any new movies, I cancelled.",Positive
+F0056,241,Good variety but app is slow.,Positive
+F0057,173,"Decent experience, but can improve.",Negative
+F0058,209,"Decent experience, but can improve.",Positive
+F0059,44,"Great content, I love it!",Neutral
+F0060,262,Good variety but app is slow.,Positive
+F0061,7,Good variety but app is slow.,Neutral
+F0062,209,"Great content, I love it!",Negative
+F0063,253,Good variety but app is slow.,Positive
+F0064,86,"Decent experience, but can improve.",Neutral
+F0065,261,"Amazing shows, best streaming service!",Neutral
+F0066,277,Good variety but app is slow.,Neutral
+F0067,129,"Decent experience, but can improve.",Negative
+F0068,264,"Hardly any new movies, I cancelled.",Neutral
+F0069,35,Too expensive for what it offers.,Positive
+F0070,132,"Amazing shows, best streaming service!",Neutral
+F0071,253,"Amazing shows, best streaming service!",Negative
+F0072,167,Too expensive for what it offers.,Neutral
+F0073,75,"Decent experience, but can improve.",Negative
+F0074,142,"Decent experience, but can improve.",Neutral
+F0075,284,"Decent experience, but can improve.",Positive
+F0076,98,"Amazing shows, best streaming service!",Negative
+F0077,1,Good variety but app is slow.,Positive
+F0078,300,"Amazing shows, best streaming service!",Negative
+F0079,115,"Hardly any new movies, I cancelled.",Negative
+F0080,156,Too expensive for what it offers.,Negative
+F0081,242,"Amazing shows, best streaming service!",Negative
+F0082,181,Good variety but app is slow.,Negative
+F0083,253,"Amazing shows, best streaming service!",Positive
+F0084,105,"Decent experience, but can improve.",Positive
+F0085,206,"Hardly any new movies, I cancelled.",Negative
+F0086,279,"Decent experience, but can improve.",Positive
+F0087,58,Good variety but app is slow.,Negative
+F0088,4,Too expensive for what it offers.,Neutral
+F0089,108,Good variety but app is slow.,Negative
+F0090,270,"Amazing shows, best streaming service!",Positive
+F0091,242,Good variety but app is slow.,Positive
+F0092,72,"Amazing shows, best streaming service!",Negative
+F0093,190,"Amazing shows, best streaming service!",Negative
+F0094,66,"Decent experience, but can improve.",Positive
+F0095,136,"Decent experience, but can improve.",Positive
+F0096,190,"Amazing shows, best streaming service!",Negative
+F0097,6,Too expensive for what it offers.,Neutral
+F0098,217,"Amazing shows, best streaming service!",Negative
+F0099,264,"Decent experience, but can improve.",Positive
+F0100,220,Too expensive for what it offers.,Positive
+F0101,88,"Hardly any new movies, I cancelled.",Negative
+F0102,10,"Amazing shows, best streaming service!",Neutral
+F0103,93,"Great content, I love it!",Negative
+F0104,58,"Decent experience, but can improve.",Positive
+F0105,7,Too expensive for what it offers.,Positive
+F0106,198,"Decent experience, but can improve.",Negative
+F0107,46,"Decent experience, but can improve.",Positive
+F0108,265,Good variety but app is slow.,Negative
+F0109,187,"Hardly any new movies, I cancelled.",Negative
+F0110,273,"Amazing shows, best streaming service!",Neutral
+F0111,59,"Hardly any new movies, I cancelled.",Neutral
+F0112,242,"Great content, I love it!",Neutral
+F0113,20,Too expensive for what it offers.,Positive
+F0114,227,Too expensive for what it offers.,Positive
+F0115,42,"Great content, I love it!",Neutral
+F0116,232,"Hardly any new movies, I cancelled.",Positive
+F0117,226,"Amazing shows, best streaming service!",Negative
+F0118,234,"Decent experience, but can improve.",Neutral
+F0119,224,"Amazing shows, best streaming service!",Positive
+F0120,30,"Decent experience, but can improve.",Neutral
+F0121,93,"Great content, I love it!",Neutral
+F0122,161,"Great content, I love it!",Neutral
+F0123,291,Good variety but app is slow.,Neutral
+F0124,132,"Hardly any new movies, I cancelled.",Positive
+F0125,98,Too expensive for what it offers.,Positive
+F0126,172,"Great content, I love it!",Neutral
+F0127,165,"Decent experience, but can improve.",Negative
+F0128,90,"Hardly any new movies, I cancelled.",Neutral
+F0129,196,"Amazing shows, best streaming service!",Positive
+F0130,82,"Great content, I love it!",Neutral
+F0131,142,Good variety but app is slow.,Negative
+F0132,128,Good variety but app is slow.,Positive
+F0133,37,"Decent experience, but can improve.",Positive
+F0134,202,"Decent experience, but can improve.",Negative
+F0135,223,"Decent experience, but can improve.",Negative
+F0136,201,"Decent experience, but can improve.",Negative
+F0137,153,"Decent experience, but can improve.",Neutral
+F0138,285,Good variety but app is slow.,Positive
+F0139,221,Good variety but app is slow.,Negative
+F0140,59,"Hardly any new movies, I cancelled.",Negative
+F0141,290,Too expensive for what it offers.,Positive
+F0142,123,"Hardly any new movies, I cancelled.",Positive
+F0143,102,"Great content, I love it!",Negative
+F0144,95,"Great content, I love it!",Neutral
+F0145,119,"Great content, I love it!",Neutral
+F0146,274,"Hardly any new movies, I cancelled.",Positive
+F0147,151,"Decent experience, but can improve.",Neutral
+F0148,289,"Hardly any new movies, I cancelled.",Negative
+F0149,46,Too expensive for what it offers.,Negative
+F0150,127,"Amazing shows, best streaming service!",Positive
+F0151,271,"Decent experience, but can improve.",Negative
+F0152,281,"Decent experience, but can improve.",Neutral
+F0153,293,"Great content, I love it!",Negative
+F0154,53,"Great content, I love it!",Negative
+F0155,180,"Great content, I love it!",Negative
+F0156,161,"Amazing shows, best streaming service!",Positive
+F0157,138,Too expensive for what it offers.,Positive
+F0158,107,"Great content, I love it!",Positive
+F0159,125,Good variety but app is slow.,Negative
+F0160,242,Good variety but app is slow.,Neutral
+F0161,151,Good variety but app is slow.,Neutral
+F0162,147,Good variety but app is slow.,Neutral
+F0163,147,"Amazing shows, best streaming service!",Negative
+F0164,92,Good variety but app is slow.,Neutral
+F0165,131,"Great content, I love it!",Positive
+F0166,49,"Hardly any new movies, I cancelled.",Negative
+F0167,39,"Great content, I love it!",Positive
+F0168,239,"Amazing shows, best streaming service!",Neutral
+F0169,289,Good variety but app is slow.,Neutral
+F0170,32,"Hardly any new movies, I cancelled.",Negative
+F0171,170,"Hardly any new movies, I cancelled.",Negative
+F0172,255,"Hardly any new movies, I cancelled.",Negative
+F0173,222,"Great content, I love it!",Neutral
+F0174,38,"Amazing shows, best streaming service!",Negative
+F0175,47,"Decent experience, but can improve.",Neutral
+F0176,179,Good variety but app is slow.,Positive
+F0177,112,Too expensive for what it offers.,Positive
+F0178,156,"Decent experience, but can improve.",Negative
+F0179,123,Good variety but app is slow.,Neutral
+F0180,138,"Great content, I love it!",Negative
+F0181,110,Too expensive for what it offers.,Neutral
+F0182,30,Too expensive for what it offers.,Positive
+F0183,111,Too expensive for what it offers.,Positive
+F0184,75,"Decent experience, but can improve.",Positive
+F0185,48,"Decent experience, but can improve.",Negative
+F0186,150,"Great content, I love it!",Neutral
+F0187,151,Good variety but app is slow.,Neutral
+F0188,35,Good variety but app is slow.,Positive
+F0189,278,"Decent experience, but can improve.",Positive
+F0190,289,"Decent experience, but can improve.",Neutral
+F0191,217,Good variety but app is slow.,Positive
+F0192,26,"Great content, I love it!",Neutral
+F0193,168,"Amazing shows, best streaming service!",Positive
+F0194,279,"Decent experience, but can improve.",Negative
+F0195,260,"Great content, I love it!",Negative
+F0196,295,"Decent experience, but can improve.",Neutral
+F0197,176,"Great content, I love it!",Neutral
+F0198,251,"Hardly any new movies, I cancelled.",Positive
+F0199,137,Too expensive for what it offers.,Neutral
+F0200,165,"Amazing shows, best streaming service!",Negative
+F0201,264,"Hardly any new movies, I cancelled.",Neutral
+F0202,1,"Amazing shows, best streaming service!",Negative
+F0203,97,"Great content, I love it!",Positive
+F0204,124,"Amazing shows, best streaming service!",Negative
+F0205,255,"Amazing shows, best streaming service!",Neutral
+F0206,25,"Great content, I love it!",Positive
+F0207,127,Good variety but app is slow.,Positive
+F0208,111,"Hardly any new movies, I cancelled.",Negative
+F0209,286,"Hardly any new movies, I cancelled.",Negative
+F0210,220,Too expensive for what it offers.,Positive
+F0211,44,"Decent experience, but can improve.",Negative
+F0212,127,Good variety but app is slow.,Positive
+F0213,99,Too expensive for what it offers.,Positive
+F0214,37,"Decent experience, but can improve.",Positive
+F0215,52,"Amazing shows, best streaming service!",Negative
+F0216,239,"Decent experience, but can improve.",Negative
+F0217,140,Too expensive for what it offers.,Negative
+F0218,118,"Amazing shows, best streaming service!",Neutral
+F0219,162,"Hardly any new movies, I cancelled.",Neutral
+F0220,80,"Great content, I love it!",Positive
+F0221,111,"Hardly any new movies, I cancelled.",Positive
+F0222,62,Too expensive for what it offers.,Neutral
+F0223,49,"Great content, I love it!",Neutral
+F0224,41,"Amazing shows, best streaming service!",Neutral
+F0225,73,Good variety but app is slow.,Neutral
+F0226,162,"Amazing shows, best streaming service!",Positive
+F0227,299,Too expensive for what it offers.,Positive
+F0228,77,Too expensive for what it offers.,Positive
+F0229,126,"Great content, I love it!",Positive
+F0230,197,"Great content, I love it!",Negative
+F0231,160,"Decent experience, but can improve.",Neutral
+F0232,54,"Great content, I love it!",Negative
+F0233,73,Too expensive for what it offers.,Positive
+F0234,62,"Decent experience, but can improve.",Negative
+F0235,80,"Hardly any new movies, I cancelled.",Neutral
+F0236,1,"Amazing shows, best streaming service!",Neutral
+F0237,230,"Decent experience, but can improve.",Neutral
+F0238,102,Too expensive for what it offers.,Positive
+F0239,2,"Decent experience, but can improve.",Negative
+F0240,283,"Great content, I love it!",Neutral
+F0241,92,Good variety but app is slow.,Neutral
+F0242,239,"Great content, I love it!",Negative
+F0243,205,"Amazing shows, best streaming service!",Neutral
+F0244,188,Too expensive for what it offers.,Negative
+F0245,226,"Decent experience, but can improve.",Neutral
+F0246,250,"Amazing shows, best streaming service!",Negative
+F0247,31,Too expensive for what it offers.,Negative
+F0248,131,Good variety but app is slow.,Negative
+F0249,135,"Hardly any new movies, I cancelled.",Neutral
+F0250,5,"Amazing shows, best streaming service!",Negative
+F0251,189,Good variety but app is slow.,Neutral
+F0252,71,Too expensive for what it offers.,Neutral
+F0253,294,"Hardly any new movies, I cancelled.",Negative
+F0254,139,Good variety but app is slow.,Positive
+F0255,14,"Great content, I love it!",Positive
+F0256,276,"Amazing shows, best streaming service!",Negative
+F0257,83,"Amazing shows, best streaming service!",Negative
+F0258,254,"Decent experience, but can improve.",Neutral
+F0259,248,"Hardly any new movies, I cancelled.",Negative
+F0260,193,Good variety but app is slow.,Negative
+F0261,217,Good variety but app is slow.,Neutral
+F0262,211,"Great content, I love it!",Neutral
+F0263,65,"Amazing shows, best streaming service!",Positive
+F0264,260,"Hardly any new movies, I cancelled.",Neutral
+F0265,65,"Amazing shows, best streaming service!",Positive
+F0266,216,"Hardly any new movies, I cancelled.",Neutral
+F0267,220,"Hardly any new movies, I cancelled.",Neutral
+F0268,73,"Great content, I love it!",Neutral
+F0269,182,"Great content, I love it!",Neutral
+F0270,137,"Amazing shows, best streaming service!",Neutral
+F0271,286,"Great content, I love it!",Positive
+F0272,142,"Great content, I love it!",Positive
+F0273,83,"Amazing shows, best streaming service!",Positive
+F0274,236,"Amazing shows, best streaming service!",Negative
+F0275,215,Good variety but app is slow.,Neutral
+F0276,287,"Hardly any new movies, I cancelled.",Positive
+F0277,48,Too expensive for what it offers.,Neutral
+F0278,273,Good variety but app is slow.,Neutral
+F0279,190,Good variety but app is slow.,Neutral
+F0280,286,"Great content, I love it!",Negative
+F0281,202,Too expensive for what it offers.,Neutral
+F0282,252,Too expensive for what it offers.,Neutral
+F0283,170,"Hardly any new movies, I cancelled.",Neutral
+F0284,162,Too expensive for what it offers.,Neutral
+F0285,280,"Hardly any new movies, I cancelled.",Positive
+F0286,212,"Hardly any new movies, I cancelled.",Positive
+F0287,260,"Hardly any new movies, I cancelled.",Positive
+F0288,152,"Hardly any new movies, I cancelled.",Neutral
+F0289,225,Too expensive for what it offers.,Negative
+F0290,139,"Hardly any new movies, I cancelled.",Negative
+F0291,218,"Decent experience, but can improve.",Negative
+F0292,134,"Amazing shows, best streaming service!",Negative
+F0293,282,"Hardly any new movies, I cancelled.",Positive
+F0294,179,Too expensive for what it offers.,Neutral
+F0295,130,"Hardly any new movies, I cancelled.",Positive
+F0296,206,"Hardly any new movies, I cancelled.",Positive
+F0297,22,Too expensive for what it offers.,Neutral
+F0298,98,"Decent experience, but can improve.",Negative
+F0299,83,"Amazing shows, best streaming service!",Neutral
+F0300,151,"Hardly any new movies, I cancelled.",Negative

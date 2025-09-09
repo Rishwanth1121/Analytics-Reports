@@ -1,0 +1,51 @@
+CustomerID,Name,Email,Age,Gender,Location,PurchaseAmount,SignupDate,LastPurchaseDate
+1001,Customer_1001,user1001@example.com,,Female,Delhi,262.34,2020-04-04,2020-10-30
+1002,Customer_1002,user1002@example.com,46.0,Female,London,111.91,2022-03-08,2023-06-19
+1003,Customer_1003,user1003@example.com,,Male,New York,290.42,2022-02-05,2023-03-21
+1004,Customer_1004,invalid_email,,,New York,229.85,2021-04-30,2022-04-09
+1005,Customer_1005,user1005@example.com,,Female,Delhi,,2020-01-15,2021-02-25
+1006,Customer_1006,user1006@example.com,,Male,Toronto,169.08,2021-06-27,2022-03-12
+1007,Customer_1007,invalid_email,56.0,,Toronto,107.3,2020-12-01,2022-08-02
+1008,Customer_1008,user1008@example.com,,Male,Delhi,245.29,2022-08-19,2024-07-26
+1009,Customer_1009,user1009@example.com,,Male,Delhi,143.64,2021-03-17,2021-08-30
+1010,Customer_1010,user1010@example.com,28.0,Male,Delhi,89.76,2021-09-10,2022-10-15
+1011,Customer_1011,user1011@example.com,28.0,Female,London,171.75,2022-12-03,2024-11-20
+1012,Customer_1012,user1012@example.com,,,New York,163.08,2022-02-14,2023-05-03
+1013,Customer_1013,user1013@example.com,,Female,Sydney,205.33,2020-04-11,2021-08-11
+1014,Customer_1014,user1014@example.com,,Male,Delhi,185.9,2022-03-11,2023-11-01
+1015,Customer_1015,user1015@example.com,,Female,New York,,2020-04-03,2021-11-27
+1016,Customer_1016,user1016@example.com,,Female,Sydney,,2021-04-02,2022-12-23
+1017,Customer_1017,user1017@example.com,39.0,Female,Toronto,296.07,2022-09-04,2023-07-14
+1018,Customer_1018,user1018@example.com,,,Delhi,255.87,2021-01-28,2022-08-18
+1019,Customer_1019,user1019@example.com,,Female,London,186.27,2022-10-16,2023-07-03
+1020,Customer_1020,user1020@example.com,,,London,127.43,2020-06-15,2021-05-31
+1021,Customer_1021,user1021@example.com,,Male,Delhi,295.09,2022-11-30,2024-11-26
+1022,Customer_1022,user1022@example.com,55.0,Male,Toronto,262.84,2020-05-05,2022-04-07
+1023,Customer_1023,user1023@example.com,19.0,Female,Toronto,412.48,2020-07-11,2022-07-02
+1024,Customer_1024,user1024@example.com,38.0,Male,Toronto,221.08,2020-06-21,2021-04-01
+1025,Customer_1025,user1025@example.com,,Female,London,331.34,2022-05-17,2023-06-03
+1026,Customer_1026,user1026@example.com,29.0,Female,London,236.87,2020-09-01,2021-10-01
+1027,Customer_1027,invalid_email,,Female,Toronto,206.87,2021-02-22,2022-10-30
+1028,Customer_1028,user1028@example.com,61.0,,Delhi,79.2,2022-10-26,2023-06-13
+1029,Customer_1029,user1029@example.com,42.0,Female,Sydney,,2020-11-25,2021-04-14
+1030,Customer_1030,user1030@example.com,,Female,Toronto,,2020-08-27,2021-09-30
+1031,Customer_1031,user1031@example.com,,Female,New York,257.72,2021-01-10,2022-05-14
+1032,Customer_1032,user1032@example.com,45.0,Female,Toronto,132.53,2020-08-17,2022-05-10
+1033,Customer_1033,user1033@example.com,33.0,Male,New York,158.93,2021-12-16,2023-09-22
+1034,Customer_1034,user1034@example.com,32.0,Male,Toronto,196.52,2021-10-13,2022-04-08
+1035,Customer_1035,user1035@example.com,,Female,London,177.98,2021-01-20,2022-03-08
+1036,Customer_1036,user1036@example.com,61.0,,Toronto,74.95,2021-08-06,2022-03-25
+1037,Customer_1037,user1037@example.com,,,Delhi,136.35,2021-04-12,2022-11-11
+1038,Customer_1038,user1038@example.com,,Female,New York,274.45,2021-09-05,2022-08-10
+1039,Customer_1039,user1039@example.com,24.0,,New York,,2021-04-07,2022-12-26
+1040,Customer_1040,user1040@example.com,,Female,London,254.22,2022-04-06,2023-02-10
+1041,Customer_1041,user1041@example.com,,Female,Sydney,255.88,2022-02-27,2024-02-05
+1042,Customer_1042,user1042@example.com,56.0,,London,213.89,2021-01-13,2022-08-02
+1043,Customer_1043,user1043@example.com,,,Sydney,252.98,2022-07-19,2023-08-29
+1044,Customer_1044,user1044@example.com,,,New York,,2020-12-18,2022-06-04
+1045,Customer_1045,user1045@example.com,42.0,Male,New York,219.29,2021-04-27,2022-11-02
+1046,Customer_1046,invalid_email,,Female,London,186.54,2020-08-04,2020-10-21
+1047,Customer_1047,user1047@example.com,,,New York,293.18,2021-07-29,2021-09-04
+1048,Customer_1048,user1048@example.com,,,New York,180.34,2021-10-15,2021-10-29
+1049,Customer_1049,user1049@example.com,19.0,,Delhi,138.43,2020-06-27,2021-04-19
+1050,Customer_1050,user1050@example.com,37.0,Male,Toronto,,2020-06-26,2020-09-15

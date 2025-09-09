@@ -1,0 +1,51 @@
+CustomerID,Name,Email,Age,Gender,Location,PurchaseAmount,SignupDate,LastPurchaseDate,TenureDays,RecencyDays
+1001,Customer_1001,user1001@example.com,35,Female,Delhi,262.34,04-04-2020,30-10-2020,1982,1773
+1002,Customer_1002,user1002@example.com,46,Female,London,111.91,08-03-2022,19-06-2023,1279,811
+1003,Customer_1003,user1003@example.com,37,Male,New York,290.42,05-02-2022,21-03-2023,1310,901
+1004,Customer_1004,user1004@example.com,35,Female,New York,229.85,30-04-2021,09-04-2022,1591,1247
+1005,Customer_1005,user1005@example.com,35,Female,Delhi,164.77,15-01-2020,25-02-2021,2062,1655
+1006,Customer_1006,user1006@example.com,37,Male,Toronto,169.08,27-06-2021,12-03-2022,1533,1275
+1007,Customer_1007,user1007@example.com,35,Female,Toronto,107.3,01-12-2020,02-08-2022,1741,1132
+1008,Customer_1008,user1008@example.com,28,Male,Delhi,245.29,19-08-2022,26-07-2024,1115,408
+1009,Customer_1009,user1009@example.com,28,Male,Delhi,143.64,17-03-2021,30-08-2021,1635,1469
+1010,Customer_1010,user1010@example.com,28,Male,Delhi,89.76,10-09-2021,15-10-2022,1458,1058
+1011,Customer_1011,user1011@example.com,28,Female,London,171.75,03-12-2022,20-11-2024,1009,291
+1012,Customer_1012,user1012@example.com,35,Female,New York,163.08,14-02-2022,03-05-2023,1301,858
+1013,Customer_1013,user1013@example.com,42,Female,Sydney,205.33,11-04-2020,11-08-2021,1975,1488
+1014,Customer_1014,user1014@example.com,28,Male,Delhi,185.9,11-03-2022,01-11-2023,1276,676
+1015,Customer_1015,user1015@example.com,35,Female,New York,229.85,03-04-2020,27-11-2021,1983,1380
+1016,Customer_1016,user1016@example.com,42,Female,Sydney,252.98,02-04-2021,23-12-2022,1619,989
+1017,Customer_1017,user1017@example.com,39,Female,Toronto,296.07,04-09-2022,14-07-2023,1099,786
+1018,Customer_1018,user1018@example.com,35,Female,Delhi,255.87,28-01-2021,18-08-2022,1683,1116
+1019,Customer_1019,user1019@example.com,29,Female,London,186.27,16-10-2022,03-07-2023,1057,797
+1020,Customer_1020,user1020@example.com,35,Female,London,127.43,15-06-2020,31-05-2021,1910,1560
+1021,Customer_1021,user1021@example.com,28,Male,Delhi,295.09,30-11-2022,26-11-2024,1012,285
+1022,Customer_1022,user1022@example.com,55,Male,Toronto,262.84,05-05-2020,07-04-2022,1951,1249
+1023,Customer_1023,user1023@example.com,19,Female,Toronto,412.48,11-07-2020,02-07-2022,1884,1163
+1024,Customer_1024,user1024@example.com,38,Male,Toronto,221.08,21-06-2020,01-04-2021,1904,1620
+1025,Customer_1025,user1025@example.com,29,Female,London,331.34,17-05-2022,03-06-2023,1209,827
+1026,Customer_1026,user1026@example.com,29,Female,London,236.87,01-09-2020,01-10-2021,1832,1437
+1027,Customer_1027,user1027@example.com,39,Female,Toronto,206.87,22-02-2021,30-10-2022,1658,1043
+1028,Customer_1028,user1028@example.com,35,Female,Delhi,79.2,26-10-2022,13-06-2023,1047,817
+1029,Customer_1029,user1029@example.com,42,Female,Sydney,252.98,25-11-2020,14-04-2021,1747,1607
+1030,Customer_1030,user1030@example.com,39,Female,Toronto,201.695,27-08-2020,30-09-2021,1837,1438
+1031,Customer_1031,user1031@example.com,35,Female,New York,257.72,10-01-2021,14-05-2022,1701,1212
+1032,Customer_1032,user1032@example.com,45,Female,Toronto,132.53,17-08-2020,10-05-2022,1847,1216
+1033,Customer_1033,user1033@example.com,33,Male,New York,158.93,16-12-2021,22-09-2023,1361,716
+1034,Customer_1034,user1034@example.com,32,Male,Toronto,196.52,13-10-2021,08-04-2022,1425,1248
+1035,Customer_1035,user1035@example.com,29,Female,London,177.98,20-01-2021,08-03-2022,1691,1279
+1036,Customer_1036,user1036@example.com,35,Female,Toronto,74.95,06-08-2021,25-03-2022,1493,1262
+1037,Customer_1037,user1037@example.com,35,Female,Delhi,136.35,12-04-2021,11-11-2022,1609,1031
+1038,Customer_1038,user1038@example.com,35,Female,New York,274.45,05-09-2021,10-08-2022,1463,1124
+1039,Customer_1039,user1039@example.com,35,Female,New York,229.85,07-04-2021,26-12-2022,1614,986
+1040,Customer_1040,user1040@example.com,29,Female,London,254.22,06-04-2022,10-02-2023,1250,940
+1041,Customer_1041,user1041@example.com,42,Female,Sydney,255.88,27-02-2022,05-02-2024,1288,580
+1042,Customer_1042,user1042@example.com,35,Female,London,213.89,13-01-2021,02-08-2022,1698,1132
+1043,Customer_1043,user1043@example.com,35,Female,Sydney,252.98,19-07-2022,29-08-2023,1146,740
+1044,Customer_1044,user1044@example.com,35,Female,New York,229.85,18-12-2020,04-06-2022,1724,1191
+1045,Customer_1045,user1045@example.com,42,Male,New York,219.29,27-04-2021,02-11-2022,1594,1040
+1046,Customer_1046,user1046@example.com,29,Female,London,186.54,04-08-2020,21-10-2020,1860,1782
+1047,Customer_1047,user1047@example.com,35,Female,New York,293.18,29-07-2021,04-09-2021,1501,1464
+1048,Customer_1048,user1048@example.com,35,Female,New York,180.34,15-10-2021,29-10-2021,1423,1409
+1049,Customer_1049,user1049@example.com,35,Female,Delhi,138.43,27-06-2020,19-04-2021,1898,1602
+1050,Customer_1050,user1050@example.com,37,Male,Toronto,201.695,26-06-2020,15-09-2020,1899,1818
